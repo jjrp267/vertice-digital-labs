@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+
+# Buscadores tradicionales e IA en vivo
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Rastreadores de entrenamiento de IA (opcional: descomenta si quieres bloquearlos)
+# User-agent: GPTBot
+# Disallow: /
+# User-agent: Google-Extended
+# Disallow: /
+# User-agent: ClaudeBot
+# Disallow: /
+# User-agent: CCBot
+# Disallow: /
+
+Sitemap: https://tu-dominio.vercel.app/sitemap.xml
