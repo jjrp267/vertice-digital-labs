@@ -27,4 +27,4 @@ Allow: /
 # User-agent: CCBot
 # Disallow: /
 
-Sitemap: https://tu-dominio.vercel.app/sitemap.xml
+Sitemap: https://vertice-digital-labs.vercel.app/sitemap.xml
