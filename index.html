@@ -1,19 +1,16 @@
 <!DOCTYPE html>
-<html lang="es" class="dark scroll-smooth">
+<html lang="es" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vértice Digital Labs | Equipo de Desarrollo Web, SEO Técnico y Posicionamiento en IA (GEO)</title>
+  <title>Vértice Digital Labs | Web · SEO · GEO Team</title>
   <meta name="google-site-verification" content="pGXdVXpLNAVqBLwuRFgy-h_2qQK4DfMLxWU-klrzkZk" />
-  <meta name="description" content="Equipo multidisciplinar de desarrolladores web, arquitectos de datos y especialistas en SEO técnico y Generative Engine Optimization (GEO). Hacemos que tu web destaque en Google, ChatGPT, Gemini y Perplexity." />
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
-  <link rel="canonical" href="[https://vertice-digital-labs.vercel.app/](https://vertice-digital-labs.vercel.app/)" />
-  <!-- Tipografías Google Fonts: Inter y JetBrains Mono -->
+
+  <meta name="description" content="Consultora técnica especializada en Desarrollo Web de alto rendimiento, SEO técnico y GEO (Generative Engine Optimization) para ChatGPT, Gemini y Perplexity." />
+  <link rel="canonical" href="https://verticedigitallabs.es/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS CDN -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -21,1030 +18,1317 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
           },
           colors: {
             brand: {
-              400: '#38bdf8',
-              500: '#0ea5e9',
-              600: '#0284c7',
-            },
-            accent: {
-              400: '#22d3ee',
-              500: '#06b6d4',
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              400: '#818cf8',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca'
             }
           }
         }
       }
     };
   </script>
-
-  <!-- Datos Estructurados Schema.org JSON-LD para Buscadores y Motores de IA -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://verticedigitallab.es/#organization",
-        "name": "Vértice Digital Labs",
-        "description": "Equipo de desarrolladores web, arquitectos de software y consultores especializados en ingeniería web, SEO técnico y optimización para motores de inteligencia artificial (GEO).",
-        "url": "https://verticedigitallab.es",
-        "telephone": "+34 619 88 50 18",
-        "areaServed": {
-          "@type": "Country",
-          "name": "España"
-        },
-        "priceRange": "€€",
-        "knowsAbout": [
-          "Desarrollo Web de Alto Rendimiento",
-          "SEO Técnico",
-          "Generative Engine Optimization (GEO)",
-          "Datos Estructurados Schema.org JSON-LD",
-          "Core Web Vitals"
-        ],
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Servicios de Ingeniería Web y Visibilidad en IA",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "name": "Auditorías y Diagnóstico Inicial SEO + GEO",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "minPrice": "250",
-                "maxPrice": "600",
-                "priceCurrency": "EUR"
-              }
-            },
-            {
-              "@type": "Offer",
-              "name": "Desarrollo Web y Arquitectura Técnica",
-              "description": "Desarrollo de aplicaciones y sitios web ultrarrápidos con HTML semántico y renderizado limpio."
-            },
-            {
-              "@type": "Offer",
-              "name": "Optimización para IA y Datos Estructurados",
-              "description": "Implementación de JSON-LD, apertura a rastreadores de IA y redacción citable BLUF."
-            }
-          ]
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://verticedigitallab.es/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Qué es el posicionamiento GEO y en qué se diferencia del SEO tradicional?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "El GEO (Generative Engine Optimization) optimiza la arquitectura, los datos estructurados y la claridad semántica de una web para que modelos como ChatGPT, Gemini o Perplexity la citen y recomienden directamente en sus respuestas. Mientras el SEO busca posicionar enlaces en buscadores clásicos, el GEO convierte tu negocio en la fuente elegida por la IA."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué incluye exactamente la Auditoría y Diagnóstico Inicial SEO + GEO?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Nuestra auditoría de pago único (entre 250 € y 600 €) analiza cuatro pilares críticos: test real de visibilidad de tu marca en ChatGPT, Gemini y Perplexity; revisión técnica de rastreo (robots.txt, bots de IA y sitemaps); diagnóstico de datos estructurados Schema.org; y una hoja de ruta priorizada presentada en videollamada."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Por qué muchas webs modernas no son recomendadas por las inteligencias artificiales?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "La mayoría de webs fallan en visibilidad IA por tres motivos técnicos: bloquean sin saberlo bots como GPTBot o Google-Extended en su servidor, dependen de JavaScript pesado que dificulta la lectura automática o carecen de marcado JSON-LD y respuestas directas que permitan a los modelos extraer información verificable."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cuánto tiempo tarda en notarse una mejora en buscadores y respuestas de IA?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Las correcciones técnicas de rastreo, velocidad y datos estructurados suelen ser indexadas por Google y Bing en un plazo de entre 2 y 4 semanas. Una vez consolidada la indexación y la estructura citable del contenido, los motores generativos comienzan a incorporar la marca en sus recomendaciones en 4 a 8 semanas."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
-
   <style>
-    /* Estilos de apoyo para transiciones suaves y fondo técnico sutil */
-    .bg-grid-pattern {
-      background-image: radial-gradient(rgba(56, 189, 248, 0.14) 1px, transparent 1px);
-      background-size: 28px 28px;
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .fade-in { animation: fadeIn 0.28s ease-out forwards; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
     }
-    .dark .bg-grid-pattern {
-      background-image: radial-gradient(rgba(56, 189, 248, 0.12) 1px, transparent 1px);
+    .grid-bg {
+      background-image: linear-gradient(to right, rgba(99, 102, 241, 0.06) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(99, 102, 241, 0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
     }
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    .dark .grid-bg {
+      background-image: linear-gradient(to right, rgba(129, 140, 248, 0.07) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(129, 140, 248, 0.07) 1px, transparent 1px);
     }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.4); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(99, 102, 241, 0.6); }
   </style>
+  <!-- JSON-LD dinámico gestionado por el router -->
+  <script id="dynamic-jsonld" type="application/ld+json">{}</script>
 </head>
-<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased selection:bg-sky-500/30 selection:text-sky-300 transition-colors duration-300">
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col">
 
-  <!-- Barra de Navegación Fija -->
-  <header class="sticky top-0 z-40 backdrop-blur-md bg-white/80 dark:bg-slate-950/80 border-b border-slate-200/80 dark:border-slate-800/80">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <!-- Identidad de Agencia / Equipo -->
-      <a href="#inicio" class="flex items-center gap-2.5 group">
-        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-500 to-cyan-400 flex items-center justify-center text-slate-950 font-mono font-bold text-base shadow-lg shadow-sky-500/20 group-hover:scale-105 transition-transform">
-          &lt;/&gt;
+  <!-- Barra superior de navegación -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Logo -->
+      <a href="#/" onclick="navigate('/'); return false;" class="flex items-center gap-2.5 group shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-cyan-500 flex items-center justify-center shadow-lg shadow-indigo-500/20 group-hover:scale-105 transition-transform">
+          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l8 16H4L12 3z" />
+            <path d="M12 10v4" />
+            <circle cx="12" cy="16.5" r="0.5" fill="currentColor" />
+          </svg>
         </div>
-        <div class="flex flex-col">
-          <span class="font-bold tracking-tight text-base sm:text-lg leading-none">Vértice Digital <span class="text-sky-500">Labs</span></span>
-          <span class="text-[11px] font-mono text-slate-500 dark:text-slate-400 tracking-wider uppercase mt-0.5">Web · SEO · GEO Team</span>
+        <div class="leading-tight">
+          <div class="font-bold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white">Vértice Digital Labs</div>
+          <div class="text-[10px] font-mono uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Web · SEO · GEO Team</div>
         </div>
       </a>
 
-      <!-- Enlaces Desktop -->
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#equipo" class="hover:text-sky-500 dark:hover:text-sky-400 transition-colors">El Equipo</a>
-        <a href="#servicios" class="hover:text-sky-500 dark:hover:text-sky-400 transition-colors">Servicios</a>
-        <a href="#diagnostico-interactivo" class="hover:text-sky-500 dark:hover:text-sky-400 transition-colors">Autodiagnóstico</a>
-        <a href="#proyectos" class="hover:text-sky-500 dark:hover:text-sky-400 transition-colors">Casos de Éxito</a>
-        <a href="#faq" class="hover:text-sky-500 dark:hover:text-sky-400 transition-colors">FAQ</a>
+      <!-- Navegación desktop -->
+      <nav class="hidden lg:flex items-center gap-1 text-sm font-medium">
+        <a href="#/" data-nav="/" onclick="navigate('/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Inicio</a>
+        <a href="#/equipo/" data-nav="/equipo/" onclick="navigate('/equipo/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Equipo</a>
+
+        <!-- Dropdown Servicios -->
+        <div class="relative group">
+          <button type="button" class="nav-link flex items-center gap-1 px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">
+            <span>Servicios</span>
+            <svg class="w-3.5 h-3.5 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="absolute left-0 top-full pt-2 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150">
+            <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xl p-2 space-y-1">
+              <a href="#/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="block p-2.5 rounded-xl hover:bg-indigo-50 dark:hover:bg-indigo-950/50 transition">
+                <div class="font-semibold text-sm text-slate-900 dark:text-white">Auditoría SEO + GEO</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">250 € · Diagnóstico técnico e IA</div>
+              </a>
+              <a href="#/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); return false;" class="block p-2.5 rounded-xl hover:bg-indigo-50 dark:hover:bg-indigo-950/50 transition">
+                <div class="font-semibold text-sm text-slate-900 dark:text-white">Desarrollo Web Técnico</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">600 € · Core Web Vitals y SSR</div>
+              </a>
+              <a href="#/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); return false;" class="block p-2.5 rounded-xl hover:bg-indigo-50 dark:hover:bg-indigo-950/50 transition">
+                <div class="font-semibold text-sm text-slate-900 dark:text-white">Pack GEO & Citabilidad</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">400 € · llms.txt, Schema y BLUF</div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#/autodiagnostico/" data-nav="/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Autodiagnóstico</a>
+        <a href="#/casos/" data-nav="/casos/" onclick="navigate('/casos/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Casos</a>
+        <a href="#/faq/" data-nav="/faq/" onclick="navigate('/faq/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">FAQ</a>
+        <a href="#/contacto/" data-nav="/contacto/" onclick="navigate('/contacto/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Contacto</a>
       </nav>
 
-      <!-- Controles Derecha: Tema + CTA + Menú Móvil -->
-      <div class="flex items-center gap-2.5">
-        <button id="theme-toggle" type="button" aria-label="Cambiar tema claro u oscuro" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900/70 text-slate-700 dark:text-slate-300 hover:border-sky-500/50 transition-colors">
-          <!-- Icono Sol (visible en dark mode) -->
-          <svg id="icon-sun" class="w-4 h-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <!-- Icono Luna (visible en light mode) -->
-          <svg id="icon-moon" class="w-4 h-4 block dark:hidden text-slate-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
+      <!-- Acciones derecha -->
+      <div class="flex items-center gap-2">
+        <button id="btn-export-modal" type="button" onclick="openExportModal()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border border-indigo-200 dark:border-indigo-800/80 bg-indigo-50 dark:bg-indigo-950/50 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>Mapa & Exports</span>
         </button>
 
-        <a href="#contacto" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm shadow-md shadow-sky-500/20 transition-all">
-          Solicitar Auditoría
-        </a>
+        <button id="theme-toggle" type="button" aria-label="Cambiar tema claro u oscuro" class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <svg id="icon-sun" class="w-4 h-4 hidden dark:block text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="icon-moon" class="w-4 h-4 block dark:hidden text-slate-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
 
-        <button id="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" class="md:hidden p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
-          </svg>
+        <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
     </div>
 
-    <!-- Menú Móvil Desplegable -->
-    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-4 space-y-2">
-      <a href="#equipo" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-900">El Equipo</a>
-      <a href="#servicios" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-900">Servicios y Tarifas</a>
-      <a href="#diagnostico-interactivo" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-900">Autodiagnóstico GEO</a>
-      <a href="#proyectos" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-900">Casos de Éxito</a>
-      <a href="#faq" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-900">Preguntas Frecuentes</a>
-      <a href="tel:+34619885018" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-sky-600 dark:text-sky-400 hover:bg-slate-100 dark:hover:bg-slate-900">+34 619 88 50 18</a>
-      <a href="#contacto" class="block w-full text-center mt-2 px-4 py-3 rounded-xl bg-sky-500 text-slate-950 font-semibold text-sm">Solicitar Auditoría SEO + GEO</a>
+    <!-- Menú móvil -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-1">
+      <a href="#/" onclick="navigate('/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Inicio</a>
+      <a href="#/equipo/" onclick="navigate('/equipo/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Equipo</a>
+      <div class="pt-1 pb-1 pl-3 text-xs font-mono uppercase tracking-wider text-slate-400">Servicios</div>
+      <a href="#/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); toggleMobileMenu(); return false;" class="block px-3 py-2 rounded-xl text-sm hover:bg-slate-100 dark:hover:bg-slate-800 pl-6">Auditoría SEO + GEO (250 €)</a>
+      <a href="#/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); toggleMobileMenu(); return false;" class="block px-3 py-2 rounded-xl text-sm hover:bg-slate-100 dark:hover:bg-slate-800 pl-6">Desarrollo Web (600 €)</a>
+      <a href="#/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); toggleMobileMenu(); return false;" class="block px-3 py-2 rounded-xl text-sm hover:bg-slate-100 dark:hover:bg-slate-800 pl-6">Pack GEO (400 €)</a>
+      <a href="#/autodiagnostico/" onclick="navigate('/autodiagnostico/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Autodiagnóstico GEO</a>
+      <a href="#/casos/" onclick="navigate('/casos/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Casos de Estudio</a>
+      <a href="#/faq/" onclick="navigate('/faq/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Preguntas Frecuentes</a>
+      <a href="#/contacto/" onclick="navigate('/contacto/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Contacto</a>
+      <button type="button" onclick="openExportModal(); toggleMobileMenu();" class="w-full mt-2 px-3 py-2.5 rounded-xl text-sm font-semibold bg-indigo-600 text-white">Ver Mapa del Sitio & Exports</button>
     </div>
   </header>
 
-  <main>
-    <!-- SECCIÓN HERO -->
-    <section id="inicio" class="relative overflow-hidden bg-grid-pattern pt-16 pb-20 sm:pt-24 sm:pb-28 border-b border-slate-200/70 dark:border-slate-800/70">
-      <div class="absolute inset-0 bg-gradient-to-b from-transparent via-slate-50/60 to-slate-50 dark:via-slate-950/70 dark:to-slate-950 pointer-events-none"></div>
-
-      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-3xl sm:mx-auto sm:text-center lg:max-w-4xl">
-          <!-- Badge Equipo Multidisciplinar -->
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/25 text-sky-600 dark:text-sky-400 font-mono text-xs font-medium mb-6">
-            <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
-            Equipo de Ingeniería Web, SEO Técnico &amp; Posicionamiento en IA
-          </div>
-
-          <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-6">
-            Desarrollamos webs que dominan <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-cyan-300">Google</span> y son recomendadas por la <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-sky-400">Inteligencia Artificial</span>.
-          </h1>
-
-          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed mb-8 max-w-2xl sm:mx-auto">
-            Somos un colectivo técnico de <strong>desarrolladores full-stack, arquitectos de datos y especialistas en SEO &amp; GEO</strong>. Combinamos código ultrarrápido con estructuración semántica avanzada para que ChatGPT, Gemini, Perplexity y los buscadores tradicionales elijan tu negocio.
-          </p>
-
-          <!-- Botones CTA -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center sm:justify-center gap-3.5">
-            <a href="#contacto" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm sm:text-base shadow-lg shadow-sky-500/25 transition-all">
-              <span>Solicitar Auditoría SEO + GEO</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
-              </svg>
-            </a>
-            <a href="#diagnostico-interactivo" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white/70 dark:bg-slate-900/70 hover:border-sky-500/60 font-semibold text-sm sm:text-base transition-all">
-              <span>Comprobar nivel GEO de mi web</span>
-            </a>
-          </div>
-
-          <!-- Métricas de Autoridad del Equipo -->
-          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-8 mt-12 pt-8 border-t border-slate-200 dark:border-slate-800/80 sm:text-center">
-            <div>
-              <div class="font-mono text-2xl sm:text-3xl font-bold text-sky-500">99/100</div>
-              <div class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Rendimiento Core Web Vitals</div>
-            </div>
-            <div>
-              <div class="font-mono text-2xl sm:text-3xl font-bold text-cyan-400">100%</div>
-              <div class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Accesibilidad bots IA &amp; Schema</div>
-            </div>
-            <div class="col-span-2 sm:col-span-1">
-              <div class="font-mono text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">3 Células</div>
-              <div class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Dev · Arquitectura · Estrategia GEO</div>
-            </div>
-          </div>
-        </div>
+  <!-- Barra de URL simulada + Inspector rápido de ruta -->
+  <div class="border-b border-slate-200 dark:border-slate-800/80 bg-slate-100/80 dark:bg-slate-900/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-mono font-medium shrink-0">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+          200 OK
+        </span>
+        <span class="font-mono text-slate-600 dark:text-slate-300 truncate">
+          https://verticedigitallabs.es<span id="url-bar-path" class="font-semibold text-indigo-600 dark:text-indigo-400">/</span>
+        </span>
       </div>
-    </section>
-
-    <!-- SECCIÓN SOBRE EL EQUIPO -->
-    <section id="equipo" class="py-20 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-        <div>
-          <span class="font-mono text-xs uppercase tracking-widest text-sky-500 font-semibold">01 // Ingeniería Colaborativa</span>
-          <h2 class="text-2xl sm:text-4xl font-bold tracking-tight mt-2">Un equipo técnico detrás de cada proyecto</h2>
-        </div>
-        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-md">
-          Sin intermediarios comerciales ni plantillas pesadas. Cada web y auditoría se ejecuta mediante la colaboración directa de tres especialidades técnicas.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <!-- Célula 1: Ingeniería Frontend & Backend -->
-        <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 hover:border-sky-500/40 transition-all shadow-sm">
-          <div class="w-11 h-11 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-500 mb-5">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
-            </svg>
-          </div>
-          <div class="font-mono text-xs text-sky-500 mb-1">Célula de Desarrollo</div>
-          <h3 class="text-lg font-bold mb-2.5">Ingenieros Frontend &amp; Backend</h3>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-            Nuestro equipo de desarrolladores construye interfaces limpias, HTML semántico renderizado desde el primer milisegundo y código libre de sobrecarga JavaScript para que cualquier rastreador lea el contenido sin fricción.
-          </p>
-          <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">HTML5 Semántico</span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SSR / Edge</span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Core Web Vitals</span>
-          </div>
-        </div>
-
-        <!-- Célula 2: Arquitectura de Datos y Schema -->
-        <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/40 transition-all shadow-sm">
-          <div class="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 mb-5">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path>
-            </svg>
-          </div>
-          <div class="font-mono text-xs text-cyan-400 mb-1">Célula de Datos Estructurados</div>
-          <h3 class="text-lg font-bold mb-2.5">Arquitectos de Schema &amp; Rastreo</h3>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-            Especialistas en ontologías web que traducen tus servicios, precios, ubicaciones y autoridad a grafos JSON-LD verificables, auditando permisos para GPTBot, Google-Extended, ClaudeBot y PerplexityBot.
-          </p>
-          <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">JSON-LD Graph</span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">robots.txt AI</span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Bing &amp; Google Index</span>
-          </div>
-        </div>
-
-        <!-- Célula 3: Estrategia SEO & GEO -->
-        <div class="p-6 sm:p-7 rounded-2xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 hover:border-sky-500/40 transition-all shadow-sm">
-          <div class="w-11 h-11 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-500 mb-5">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
-            </svg>
-          </div>
-          <div class="font-mono text-xs text-sky-500 mb-1">Célula de Visibilidad Generativa</div>
-          <h3 class="text-lg font-bold mb-2.5">Consultores SEO &amp; GEO</h3>
-          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-            Analistas de intención de búsqueda que estructuran los contenidos en bloques directos citables (formato BLUF), refuerzan las señales E-E-A-T y monitorizan cómo los LLM mencionan tu marca frente a la competencia.
-          </p>
-          <div class="flex flex-wrap gap-1.5 font-mono text-[11px]">
-            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Passages BLUF</span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">E-E-A-T</span>
-            <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Co-citación</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN SERVICIOS PRINCIPALES -->
-    <section id="servicios" class="py-20 sm:py-24 bg-slate-100/70 dark:bg-slate-900/40 border-y border-slate-200/80 dark:border-slate-800/80 reveal">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-2xl mb-12">
-          <span class="font-mono text-xs uppercase tracking-widest text-sky-500 font-semibold">02 // Soluciones de Alto Impacto</span>
-          <h2 class="text-2xl sm:text-4xl font-bold tracking-tight mt-2">Servicios diseñados para convertir visibilidad en negocio</h2>
-          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-3">
-            Empaquetamos nuestra capacidad de desarrollo y posicionamiento en entregables claros, medibles y sin permanencias ocultas.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
-          <!-- Tarjeta 1: Auditoría Inicial (Destacada) -->
-          <article class="relative flex flex-col justify-between p-7 rounded-2xl bg-white dark:bg-slate-950 border-2 border-sky-500 shadow-xl shadow-sky-500/10">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-4">
-                <span class="px-3 py-1 rounded-full bg-sky-500/15 text-sky-500 font-mono text-xs font-semibold">Producto Entrada</span>
-                <span class="font-mono text-xs text-slate-500 dark:text-slate-400">Pago único</span>
-              </div>
-              <h3 class="text-xl font-bold mb-2">Auditoría &amp; Diagnóstico Inicial SEO + GEO</h3>
-              <div class="flex items-baseline gap-2 mb-4">
-                <span class="text-3xl font-extrabold font-mono text-sky-500">250 € – 600 €</span>
-                <span class="text-xs text-slate-500 dark:text-slate-400">según tamaño web</span>
-              </div>
-              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
-                Radiografía técnica completa realizada por nuestro equipo para descubrir por qué Google o las IA recomiendan a tu competencia y cómo revertirlo paso a paso.
-              </p>
-
-              <ul class="space-y-3 text-sm text-slate-700 dark:text-slate-300 mb-8">
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span>Test real de menciones en <strong>ChatGPT, Gemini y Perplexity</strong></span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span>Revisión de <code class="font-mono text-xs bg-slate-100 dark:bg-slate-800 px-1.5 py-0.5 rounded">robots.txt</code>, bots IA, Sitemap y Bing/Search Console</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span>Análisis de marcado Schema.org y estructura citable</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span><strong>Sesión de presentación (30 min)</strong> con hoja de ruta priorizada</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="space-y-2.5">
-              <button type="button" onclick="openAuditModal()" class="w-full py-3 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm transition-colors">
-                Ver qué incluye el entregable
-              </button>
-              <a href="#contacto" onclick="selectServiceInForm('Auditoría & Diagnóstico Inicial SEO + GEO (250 € - 600 €)')" class="block w-full text-center py-2.5 px-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-sky-500/50 text-xs font-semibold transition-colors">
-                Reservar diagnóstico ahora
-              </a>
-            </div>
-          </article>
-
-          <!-- Tarjeta 2: Desarrollo Web & Arquitectura Técnica -->
-          <article class="flex flex-col justify-between p-7 rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:border-sky-500/40 transition-all shadow-sm">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-4">
-                <span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-mono text-xs font-medium">Ingeniería Web</span>
-                <span class="font-mono text-xs text-slate-500">Proyecto cerrado</span>
-              </div>
-              <h3 class="text-xl font-bold mb-2">Desarrollo Web &amp; Arquitectura Técnica</h3>
-              <div class="flex items-baseline gap-2 mb-4">
-                <span class="text-2xl font-bold font-mono text-slate-900 dark:text-white">A medida</span>
-                <span class="text-xs text-slate-500">según alcance</span>
-              </div>
-              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
-                Creamos o reconstruimos tu plataforma web desde cero con código limpio, carga instantánea y arquitectura orientada tanto a conversión como a rastreo profundo.
-              </p>
-
-              <ul class="space-y-3 text-sm text-slate-700 dark:text-slate-300 mb-8">
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-sky-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span>HTML semántico puro y renderizado limpio sin bloqueos JS</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-sky-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span>Optimización extrema de <strong>Core Web Vitals</strong> (móvil y escritorio)</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-sky-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span>Diseño responsive moderno centrado en captación de leads</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-sky-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span>Integración nativa de analítica y Search Console / Bing</span>
-                </li>
-              </ul>
-            </div>
-
-            <a href="#contacto" onclick="selectServiceInForm('Desarrollo Web & Arquitectura Técnica')" class="block w-full text-center py-3 px-4 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-sky-500 hover:text-slate-950 text-white font-semibold text-sm transition-colors">
-              Solicitar propuesta técnica
-            </a>
-          </article>
-
-          <!-- Tarjeta 3: Optimización para IA y Datos Estructurados -->
-          <article class="flex flex-col justify-between p-7 rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:border-cyan-500/40 transition-all shadow-sm">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-4">
-                <span class="px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-500 font-mono text-xs font-medium">Especialidad GEO</span>
-                <span class="font-mono text-xs text-slate-500">Implementación</span>
-              </div>
-              <h3 class="text-xl font-bold mb-2">Optimización para IA y Datos Estructurados</h3>
-              <div class="flex items-baseline gap-2 mb-4">
-                <span class="text-2xl font-bold font-mono text-slate-900 dark:text-white">Pack GEO</span>
-                <span class="text-xs text-slate-500">sobre web existente</span>
-              </div>
-              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
-                Adaptamos tu sitio web actual sin necesidad de rehacerlo por completo para que los motores generativos entiendan, verifiquen y recomienden tu empresa.
-              </p>
-
-              <ul class="space-y-3 text-sm text-slate-700 dark:text-slate-300 mb-8">
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span>Despliegue completo de <strong>Schema.org JSON-LD</strong> interconectado</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span>Reescritura de páginas clave en formato Pregunta + Respuesta BLUF</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span>Configuración de permisos de rastreo para crawlers de IA</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path></svg>
-                  <span>Optimización de perfil local y señales de autoridad E-E-A-T</span>
-                </li>
-              </ul>
-            </div>
-
-            <a href="#contacto" onclick="selectServiceInForm('Optimización para IA y Datos Estructurados (Pack GEO)')" class="block w-full text-center py-3 px-4 rounded-xl bg-slate-900 dark:bg-slate-800 hover:bg-cyan-500 hover:text-slate-950 text-white font-semibold text-sm transition-colors">
-              Optimizar mi web actual
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SIMULADOR RÁPIDO DE CHECKLIST SEO + GEO -->
-    <section id="diagnostico-interactivo" class="py-20 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
-      <div class="rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-slate-950 text-white border border-slate-800 p-6 sm:p-10 lg:p-12 shadow-2xl">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          <div class="lg:col-span-7">
-            <span class="font-mono text-xs uppercase tracking-widest text-cyan-400 font-semibold">03 // Herramienta Interactiva del Laboratorio</span>
-            <h2 class="text-2xl sm:text-3xl font-bold mt-2 mb-3">Autodiagnóstico Rápido de Preparación IA (GEO)</h2>
-            <p class="text-sm text-slate-300 mb-6">
-              Marca los puntos técnicos que tu página web cumple actualmente para calcular su índice estimado de citabilidad en buscadores e inteligencias artificiales.
-            </p>
-
-            <div class="space-y-3" id="geo-checklist">
-              <label class="flex items-start gap-3.5 p-3.5 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition-colors">
-                <input type="checkbox" class="geo-check mt-1 w-4 h-4 rounded accent-sky-500" data-points="20" />
-                <span class="text-sm text-slate-200"><strong>Acceso libre a bots de IA:</strong> Tu <code class="font-mono text-xs text-cyan-300">robots.txt</code> permite el paso a <code class="font-mono text-xs text-cyan-300">GPTBot</code>, <code class="font-mono text-xs text-cyan-300">Google-Extended</code> y <code class="font-mono text-xs text-cyan-300">PerplexityBot</code>.</span>
-              </label>
-
-              <label class="flex items-start gap-3.5 p-3.5 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition-colors">
-                <input type="checkbox" class="geo-check mt-1 w-4 h-4 rounded accent-sky-500" data-points="20" />
-                <span class="text-sm text-slate-200"><strong>Indexación dual Google + Bing:</strong> Tienes configurado Google Search Console y Bing Webmaster Tools (base de ChatGPT Search).</span>
-              </label>
-
-              <label class="flex items-start gap-3.5 p-3.5 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition-colors">
-                <input type="checkbox" class="geo-check mt-1 w-4 h-4 rounded accent-sky-500" data-points="20" />
-                <span class="text-sm text-slate-200"><strong>Datos Estructurados JSON-LD:</strong> Implementas Schema.org (<code class="font-mono text-xs text-cyan-300">LocalBusiness</code>, <code class="font-mono text-xs text-cyan-300">Service</code>, <code class="font-mono text-xs text-cyan-300">FAQPage</code>) validado sin errores.</span>
-              </label>
-
-              <label class="flex items-start gap-3.5 p-3.5 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition-colors">
-                <input type="checkbox" class="geo-check mt-1 w-4 h-4 rounded accent-sky-500" data-points="20" />
-                <span class="text-sm text-slate-200"><strong>Contenidos citables (BLUF):</strong> Tus páginas responden preguntas concretas en bloques claros de 40-60 palabras con datos propios.</span>
-              </label>
-
-              <label class="flex items-start gap-3.5 p-3.5 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/70 cursor-pointer transition-colors">
-                <input type="checkbox" class="geo-check mt-1 w-4 h-4 rounded accent-sky-500" data-points="20" />
-                <span class="text-sm text-slate-200"><strong>HTML renderizado y rápido:</strong> El texto principal carga en el HTML inicial (sin depender de JS complejo) y supera 90 en PageSpeed.</span>
-              </label>
-            </div>
-          </div>
-
-          <!-- Panel de Resultado Dinámico -->
-          <div class="lg:col-span-5 bg-slate-950/90 border border-slate-800 rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center justify-between mb-4">
-                <span class="font-mono text-xs text-slate-400 uppercase">Índice de Visibilidad GEO</span>
-                <span id="geo-badge" class="px-2.5 py-1 rounded-md font-mono text-xs font-semibold bg-rose-500/15 text-rose-400">Crítico</span>
-              </div>
-
-              <div class="flex items-baseline gap-2 mb-3">
-                <span id="geo-score" class="text-5xl font-extrabold font-mono text-white">0%</span>
-                <span class="text-sm text-slate-400">/ 100%</span>
-              </div>
-
-              <!-- Barra de progreso -->
-              <div class="w-full h-2.5 rounded-full bg-slate-800 overflow-hidden mb-5">
-                <div id="geo-bar" class="h-full bg-gradient-to-r from-sky-500 to-cyan-400 transition-all duration-500" style="width: 0%;"></div>
-              </div>
-
-              <p id="geo-feedback" class="text-sm text-slate-300 leading-relaxed mb-6">
-                Tu web presenta barreras técnicas importantes. Es muy probable que los motores de IA no puedan leer ni recomendar tus servicios frente a competidores optimizados.
-              </p>
-            </div>
-
-            <a href="#contacto" onclick="transferScoreToForm()" class="block w-full text-center py-3.5 px-5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm transition-all shadow-lg shadow-sky-500/20">
-              Solicitar auditoría profesional del equipo
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN CASOS DE ESTUDIO / PROYECTOS DEMOSTRATIVOS -->
-    <section id="proyectos" class="py-20 sm:py-24 bg-slate-100/70 dark:bg-slate-900/40 border-y border-slate-200/80 dark:border-slate-800/80 reveal">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-          <div>
-            <span class="font-mono text-xs uppercase tracking-widest text-sky-500 font-semibold">04 // Resultados Medibles</span>
-            <h2 class="text-2xl sm:text-4xl font-bold tracking-tight mt-2">Casos de Estudio y Arquitectura Aplicada</h2>
-          </div>
-
-          <!-- Filtros Interactivos -->
-          <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar casos de estudio">
-            <button type="button" data-filter="all" class="project-filter active px-4 py-2 rounded-xl text-xs font-mono font-semibold bg-sky-500 text-slate-950 transition-all">Todos (3)</button>
-            <button type="button" data-filter="local" class="project-filter px-4 py-2 rounded-xl text-xs font-mono font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500/50 transition-all">Negocio Local</button>
-            <button type="button" data-filter="b2b" class="project-filter px-4 py-2 rounded-xl text-xs font-mono font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500/50 transition-all">Servicios B2B</button>
-            <button type="button" data-filter="ecommerce" class="project-filter px-4 py-2 rounded-xl text-xs font-mono font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-sky-500/50 transition-all">E-Commerce</button>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-7" id="projects-grid">
-          <!-- Caso 1: Clínica Dental Local -->
-          <article data-category="local" class="project-card flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:border-sky-500/40 transition-all shadow-sm">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-4">
-                <span class="px-2.5 py-1 rounded-md bg-sky-500/10 text-sky-500 font-mono text-xs font-medium">Salud · Local SEO/GEO</span>
-                <span class="font-mono text-xs text-emerald-500 font-semibold">+210% Citas Orgánicas</span>
-              </div>
-              <h3 class="text-lg font-bold mb-2">Clínica Odontológica Especializada (Madrid)</h3>
-              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
-                <strong>Reto:</strong> Web lenta construida con constructores visuales pesados e invisible ante consultas locales en ChatGPT y Google Maps.
-                <br /><br />
-                <strong>Intervención del equipo:</strong> Reconstrucción en HTML ligero, despliegue de <code class="font-mono text-xs">Dentist</code> JSON-LD y páginas de tratamientos con preguntas frecuentes citables.
-              </p>
-            </div>
-
-            <div class="pt-4 border-t border-slate-100 dark:border-slate-800/80 grid grid-cols-3 gap-2 text-center font-mono">
-              <div class="p-2 rounded-lg bg-slate-50 dark:bg-slate-900">
-                <div class="text-sm font-bold text-sky-500">99/100</div>
-                <div class="text-[10px] text-slate-500">PageSpeed</div>
-              </div>
-              <div class="p-2 rounded-lg bg-slate-50 dark:bg-slate-900">
-                <div class="text-sm font-bold text-cyan-400">Top 3</div>
-                <div class="text-[10px] text-slate-500">Citas IA</div>
-              </div>
-              <div class="p-2 rounded-lg bg-slate-50 dark:bg-slate-900">
-                <div class="text-sm font-bold text-emerald-500">0.4s</div>
-                <div class="text-[10px] text-slate-500">Carga LCP</div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Caso 2: Despacho Jurídico B2B -->
-          <article data-category="b2b" class="project-card flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:border-sky-500/40 transition-all shadow-sm">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-4">
-                <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-500 font-mono text-xs font-medium">Legal · B2B</span>
-                <span class="font-mono text-xs text-emerald-500 font-semibold">4x Leads Cualificados</span>
-              </div>
-              <h3 class="text-lg font-bold mb-2">Firma de Derecho Mercantil y Tecnológico</h3>
-              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
-                <strong>Reto:</strong> Artículos extensos sin jerarquía semántica ni marcado de autoría E-E-A-T, omitidos por Perplexity y Gemini en búsquedas corporativas.
-                <br /><br />
-                <strong>Intervención del equipo:</strong> Estructuración en bloques BLUF, esquema <code class="font-mono text-xs">LegalService</code> + <code class="font-mono text-xs">FAQPage</code> e indexación prioritaria en Bing Webmaster.
-              </p>
-            </div>
-
-            <div class="pt-4 border-t border-slate-100 dark:border-slate-800/80 grid grid-cols-3 gap-2 text-center font-mono">
-              <div class="p-2 rounded-lg bg-slate-50 dark:bg-slate-900">
-                <div class="text-sm font-bold text-sky-500">98/100</div>
-                <div class="text-[10px] text-slate-500">PageSpeed</div>
-              </div>
-              <div class="p-2 rounded-lg bg-slate-50 dark:bg-slate-900">
-                <div class="text-sm font-bold text-cyan-400">84%</div>
-                <div class="text-[10px] text-slate-500">Share IA</div>
-              </div>
-              <div class="p-2 rounded-lg bg-slate-50 dark:bg-slate-900">
-                <div class="text-sm font-bold text-emerald-500">100%</div>
-                <div class="text-[10px] text-slate-500">Schema OK</div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Caso 3: Plataforma E-Commerce -->
-          <article data-category="ecommerce" class="project-card flex flex-col justify-between p-6 sm:p-7 rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:border-sky-500/40 transition-all shadow-sm">
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-4">
-                <span class="px-2.5 py-1 rounded-md bg-sky-500/10 text-sky-500 font-mono text-xs font-medium">Retail · E-Commerce</span>
-                <span class="font-mono text-xs text-emerald-500 font-semibold">+68% Tráfico Orgánico</span>
-              </div>
-              <h3 class="text-lg font-bold mb-2">Tienda Especializada en Equipamiento Técnico</h3>
-              <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5">
-                <strong>Reto:</strong> Catálogo renderizado íntegramente en cliente con JavaScript y bloqueo accidental de rastreadores de IA desde el firewall CDN.
-                <br /><br />
-                <strong>Intervención del equipo:</strong> Renderizado híbrido SSR, desbloqueo selectivo de bots de IA y grafo completo de <code class="font-mono text-xs">Product</code>, precios y disponibilidad.
-              </p>
-            </div>
-
-            <div class="pt-4 border-t border-slate-100 dark:border-slate-800/80 grid grid-cols-3 gap-2 text-center font-mono">
-              <div class="p-2 rounded-lg bg-slate-50 dark:bg-slate-900">
-                <div class="text-sm font-bold text-sky-500">96/100</div>
-                <div class="text-[10px] text-slate-500">PageSpeed</div>
-              </div>
-              <div class="p-2 rounded-lg bg-slate-50 dark:bg-slate-900">
-                <div class="text-sm font-bold text-cyan-400">+1.4k</div>
-                <div class="text-[10px] text-slate-500">SKUs IA</div>
-              </div>
-              <div class="p-2 rounded-lg bg-slate-50 dark:bg-slate-900">
-                <div class="text-sm font-bold text-emerald-500">-62%</div>
-                <div class="text-[10px] text-slate-500">Tiempo TTFB</div>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECCIÓN PREGUNTAS FRECUENTES (FORMATO BLUF CITABLE PARA IA) -->
-    <section id="faq" class="py-20 sm:py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
-      <div class="text-center mb-12">
-        <span class="font-mono text-xs uppercase tracking-widest text-sky-500 font-semibold">05 // Base de Conocimiento Técnico</span>
-        <h2 class="text-2xl sm:text-4xl font-bold tracking-tight mt-2">Preguntas Frecuentes sobre SEO y Posicionamiento en IA</h2>
-        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 mt-3">
-          Respuestas directas y estructuradas redactadas por nuestros especialistas para resolver dudas clave de negocio.
-        </p>
-      </div>
-
-      <div class="space-y-4">
-        <!-- FAQ 1 -->
-        <article class="p-6 rounded-2xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800">
-          <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-2.5">
-            ¿Qué es el posicionamiento GEO y en qué se diferencia del SEO tradicional?
-          </h3>
-          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            El GEO (Generative Engine Optimization) optimiza la arquitectura, los datos estructurados y la claridad semántica de una web para que modelos como ChatGPT, Gemini o Perplexity la citen y recomienden directamente en sus respuestas. Mientras el SEO busca posicionar enlaces en buscadores clásicos, el GEO convierte tu negocio en la fuente elegida por la IA.
-          </p>
-        </article>
-
-        <!-- FAQ 2 -->
-        <article class="p-6 rounded-2xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800">
-          <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-2.5">
-            ¿Qué incluye exactamente la Auditoría y Diagnóstico Inicial SEO + GEO?
-          </h3>
-          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            Nuestra auditoría de pago único (entre 250 € y 600 €) analiza cuatro pilares críticos: test real de visibilidad de tu marca en ChatGPT, Gemini y Perplexity; revisión técnica de rastreo (robots.txt, bots de IA y sitemaps); diagnóstico de datos estructurados Schema.org; y una hoja de ruta priorizada presentada en videollamada.
-          </p>
-        </article>
-
-        <!-- FAQ 3 -->
-        <article class="p-6 rounded-2xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800">
-          <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-2.5">
-            ¿Por qué muchas webs modernas no son recomendadas por las inteligencias artificiales?
-          </h3>
-          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            La mayoría de webs fallan en visibilidad IA por tres motivos técnicos: bloquean sin saberlo bots como GPTBot o Google-Extended en su servidor, dependen de JavaScript pesado que dificulta la lectura automática o carecen de marcado JSON-LD y respuestas directas que permitan a los modelos extraer información verificable.
-          </p>
-        </article>
-
-        <!-- FAQ 4 -->
-        <article class="p-6 rounded-2xl bg-white dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800">
-          <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-2.5">
-            ¿Cuánto tiempo tarda en notarse una mejora en buscadores y respuestas de IA?
-          </h3>
-          <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            Las correcciones técnicas de rastreo, velocidad y datos estructurados suelen ser indexadas por Google y Bing en un plazo de entre 2 y 4 semanas. Una vez consolidada la indexación y la estructura citable del contenido, los motores generativos comienzan a incorporar la marca en sus recomendaciones en 4 a 8 semanas.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <!-- SECCIÓN FORMULARIO DE CONTACTO INTERACTIVO -->
-    <section id="contacto" class="py-20 sm:py-24 bg-slate-100/80 dark:bg-slate-900/50 border-t border-slate-200 dark:border-slate-800 reveal">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          <!-- Columna Info Equipo -->
-          <div class="lg:col-span-5">
-            <span class="font-mono text-xs uppercase tracking-widest text-sky-500 font-semibold">06 // Inicia tu Diagnóstico</span>
-            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-2 mb-4">Hablemos de la visibilidad técnica de tu web</h2>
-            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
-              Envíanos la URL de tu negocio. Nuestro equipo de desarrolladores y consultores realizará una comprobación preliminar antes de enviarte una propuesta cerrada.
-            </p>
-
-            <div class="space-y-4 text-sm">
-              <div class="p-4 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-3">
-                <a href="tel:+34619885018" class="flex items-center gap-3 group" aria-label="Llamar al +34 619 88 50 18">
-                  <div class="w-8 h-8 rounded-lg bg-sky-500/10 text-sky-500 flex items-center justify-center shrink-0">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92z"></path>
-                    </svg>
-                  </div>
-                  <div>
-                    <div class="text-xs text-slate-500 dark:text-slate-400">Llámanos</div>
-                    <div class="font-mono font-semibold text-sky-600 dark:text-sky-400 group-hover:text-sky-500 mt-0.5">+34 619 88 50 18</div>
-                  </div>
-                </a>
-                <a href="https://wa.me/34619885018?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20vuestros%20servicios." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition-colors" aria-label="Abrir conversación de WhatsApp con Vértice Digital Labs">
-                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12.04 2a9.87 9.87 0 0 0-8.44 15.04L2.2 22l5.11-1.34A9.87 9.87 0 1 0 12.04 2zm0 17.96a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.03.8.81-2.95-.19-.31A8.06 8.06 0 1 1 12.04 19.96zm4.43-6.04c-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.29.18-.53.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.01-.37.11-.49.11-.11.24-.29.36-.43.12-.14.16-.24.24-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.75-1.82-.2-.48-.4-.42-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.24-.85.83-.85 2.03 0 1.2.87 2.36.99 2.52.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z"></path>
-                  </svg>
-                  Escribir por WhatsApp
-                </a>
-              </div>
-
-              <div class="flex items-start gap-3 p-4 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-                <div class="w-8 h-8 rounded-lg bg-sky-500/10 text-sky-500 flex items-center justify-center shrink-0 font-mono font-bold">1</div>
-                <div>
-                  <div class="font-semibold">Respuesta técnica en &lt; 24h laborables</div>
-                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Revisamos tu dominio antes de responderte.</div>
-                </div>
-              </div>
-
-              <div class="flex items-start gap-3 p-4 rounded-xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-                <div class="w-8 h-8 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center shrink-0 font-mono font-bold">2</div>
-                <div>
-                  <div class="font-semibold">Sin compromiso ni permanencias</div>
-                  <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Empieza con una Auditoría Inicial de pago único y decide después.</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Formulario -->
-          <div class="lg:col-span-7 bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
-            <form id="contact-form" novalidate class="space-y-4">
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div>
-                  <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">Nombre o Empresa *</label>
-                  <input type="text" id="name" name="name" required placeholder="Ej. Clínica Dental Norte" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 focus:border-sky-500 focus:outline-none text-sm transition-colors" />
-                </div>
-                <div>
-                  <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">Correo Corporativo *</label>
-                  <input type="email" id="email" name="email" required placeholder="contacto@tuempresa.es" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 focus:border-sky-500 focus:outline-none text-sm transition-colors" />
-                </div>
-              </div>
-
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div>
-                  <label for="website" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">URL de tu Página Web *</label>
-                  <input type="url" id="website" name="website" required placeholder="https://tuempresa.es" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 focus:border-sky-500 focus:outline-none text-sm font-mono transition-colors" />
-                </div>
-                <div>
-                  <label for="service" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">Servicio de Interés</label>
-                  <select id="service" name="service" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 focus:border-sky-500 focus:outline-none text-sm transition-colors">
-                    <option value="Auditoría & Diagnóstico Inicial SEO + GEO (250 € - 600 €)">Auditoría Inicial SEO + GEO (250 € - 600 €)</option>
-                    <option value="Desarrollo Web & Arquitectura Técnica">Desarrollo Web &amp; Arquitectura Técnica</option>
-                    <option value="Optimización para IA y Datos Estructurados (Pack GEO)">Optimización para IA &amp; Schema (Pack GEO)</option>
-                  </select>
-                </div>
-              </div>
-
-              <div>
-                <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1.5">Objetivo o Consulta Principal</label>
-                <textarea id="message" name="message" rows="3" placeholder="Cuéntanos qué servicios quieres posicionar en Google y en las recomendaciones de ChatGPT/Gemini..." class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 focus:border-sky-500 focus:outline-none text-sm transition-colors"></textarea>
-              </div>
-
-              <!-- Mensaje de Error / Éxito en UI -->
-              <div id="form-feedback" class="hidden p-4 rounded-xl text-sm font-medium"></div>
-
-              <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm sm:text-base shadow-lg shadow-sky-500/20 transition-all">
-                Enviar solicitud al equipo técnico
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 py-10">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
       <div class="flex items-center gap-2">
-        <span class="font-mono font-bold text-sky-500">&lt;/&gt;</span>
-        <span><strong>Vértice Digital Labs</strong> — Desarrollado por nuestro equipo multidisciplinar de Ingeniería Web, SEO &amp; GEO.</span>
-      </div>
-      <div class="flex flex-col sm:items-end gap-1 text-xs">
-        <a href="tel:+34619885018" class="font-mono font-semibold text-sky-600 dark:text-sky-400 hover:text-sky-500 transition-colors">+34 619 88 50 18</a>
-        <span class="font-mono">© <span id="current-year"></span> · Arquitectura Web Citable</span>
-      </div>
-    </div>
-  </footer>
-
-  <!-- MODAL DETALLE DE ENTREGABLE DE AUDITORÍA -->
-  <div id="audit-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
-    <div class="relative w-full max-w-xl rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-2xl">
-      <div class="flex items-center justify-between pb-4 border-b border-slate-200 dark:border-slate-800">
-        <div>
-          <span class="font-mono text-xs text-sky-500 uppercase">Entregable Estandarizado</span>
-          <h3 class="text-xl font-bold mt-0.5">Estructura de la Auditoría SEO + GEO</h3>
-        </div>
-        <button type="button" onclick="closeAuditModal()" aria-label="Cerrar ventana" class="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path></svg>
-        </button>
-      </div>
-
-      <div class="py-5 space-y-4 text-sm">
-        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-          <div class="font-bold text-sky-500 font-mono text-xs mb-1">BLOQUE 01 · TEST DE VISIBILIDAD EN IA</div>
-          <p class="text-slate-600 dark:text-slate-300">Simulación de 15 consultas transaccionales en ChatGPT, Gemini y Perplexity con capturas reales comparando tu marca frente a tus 3 competidores directos.</p>
-        </div>
-        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-          <div class="font-bold text-cyan-400 font-mono text-xs mb-1">BLOQUE 02 · RASTREO E INDEXACIÓN TÉCNICA</div>
-          <p class="text-slate-600 dark:text-slate-300">Auditoría de <code class="font-mono text-xs">robots.txt</code>, firewalls CDN, sitemaps XML, renderizado HTML y sincronización con Google Search Console y Bing Webmaster Tools.</p>
-        </div>
-        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-          <div class="font-bold text-sky-500 font-mono text-xs mb-1">BLOQUE 03 · SCHEMA JSON-LD &amp; CONTENIDO CITABLE</div>
-          <p class="text-slate-600 dark:text-slate-300">Validación de entidades Schema.org y propuestas concretas de reescritura en formato BLUF para tus páginas de servicio clave.</p>
-        </div>
-        <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-          <div class="font-bold text-emerald-500 font-mono text-xs mb-1">BLOQUE 04 · SESIÓN EN VIVO + HOJA DE RUTA</div>
-          <p class="text-slate-600 dark:text-slate-300">Videollamada de 30 minutos con nuestros especialistas para explicarte el informe priorizado por impacto y presupuesto cerrado si deseas que lo implementemos.</p>
-        </div>
-      </div>
-
-      <div class="flex flex-col sm:flex-row gap-3 pt-2">
-        <a href="#contacto" onclick="closeAuditModal(); selectServiceInForm('Auditoría & Diagnóstico Inicial SEO + GEO (250 € - 600 €)');" class="flex-1 text-center py-3 px-4 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm transition-colors">
-          Solicitar esta auditoría
-        </a>
-        <button type="button" onclick="closeAuditModal()" class="py-3 px-5 rounded-xl border border-slate-300 dark:border-slate-700 text-sm font-semibold">
-          Cerrar
+        <span id="badge-schema-type" class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-md bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 font-mono">
+          Schema: Organization
+        </span>
+        <button type="button" onclick="toggleSeoInspector()" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-indigo-400 dark:hover:border-indigo-500 font-medium transition">
+          <svg class="w-3.5 h-3.5 text-indigo-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <span>Inspector SEO/GEO</span>
         </button>
       </div>
     </div>
   </div>
 
-  <!-- SCRIPTS INTERACTIVOS -->
+  <!-- Panel desplegable Inspector SEO / GEO de la ruta activa -->
+  <section id="seo-inspector-panel" class="hidden border-b border-indigo-200 dark:border-indigo-900/60 bg-indigo-50/50 dark:bg-slate-900/95">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
+      <div class="flex items-center justify-between gap-4 mb-4">
+        <div>
+          <h2 class="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-indigo-500"></span>
+            Metadatos y Schema JSON-LD específicos de esta ruta
+          </h2>
+          <p class="text-xs text-slate-600 dark:text-slate-400">Cada URL dedicada emite su propia señal canónica, title, meta description y grafo estructurado.</p>
+        </div>
+        <button type="button" onclick="toggleSeoInspector()" class="text-xs font-medium px-2.5 py-1 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-white dark:hover:bg-slate-800">Cerrar</button>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="p-4 rounded-2xl bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-3 text-xs">
+          <div>
+            <div class="font-mono uppercase text-[10px] text-slate-400">URL Canónica</div>
+            <div id="insp-canonical" class="font-mono text-indigo-600 dark:text-indigo-400 break-all mt-0.5"></div>
+          </div>
+          <div>
+            <div class="font-mono uppercase text-[10px] text-slate-400">&lt;title&gt; único</div>
+            <div id="insp-title" class="font-semibold text-slate-900 dark:text-white mt-0.5"></div>
+          </div>
+          <div>
+            <div class="font-mono uppercase text-[10px] text-slate-400">&lt;meta name="description"&gt;</div>
+            <div id="insp-desc" class="text-slate-600 dark:text-slate-300 mt-0.5 leading-relaxed"></div>
+          </div>
+          <div>
+            <div class="font-mono uppercase text-[10px] text-slate-400">Tipos Schema.org activos</div>
+            <div id="insp-schemas" class="flex flex-wrap gap-1.5 mt-1"></div>
+          </div>
+        </div>
+        <div class="p-4 rounded-2xl bg-slate-950 text-slate-200 border border-slate-800 flex flex-col">
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-mono text-[10px] uppercase text-cyan-400">application/ld+json (Vista previa)</span>
+            <button type="button" onclick="copyText(document.getElementById('insp-jsonld').textContent, 'JSON-LD copiado')" class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 transition">Copiar</button>
+          </div>
+          <pre id="insp-jsonld" class="font-mono text-[11px] leading-relaxed overflow-auto max-h-56 text-emerald-300"></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contenido principal dinámico por ruta -->
+  <main id="app-content" class="flex-1 grid-bg"></main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div>
+          <div class="font-bold text-base text-slate-900 dark:text-white">Vértice Digital Labs</div>
+          <p class="text-xs font-mono text-indigo-600 dark:text-indigo-400 mt-0.5">Web · SEO · GEO Team</p>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mt-3 leading-relaxed">
+            Ingeniería web, SEO técnico y optimización para motores generativos (ChatGPT, Gemini, Perplexity y Claude).
+          </p>
+          <div class="mt-4 space-y-1 text-sm">
+            <a href="tel:+34619885018" class="block text-slate-700 dark:text-slate-300 hover:text-indigo-600 dark:hover:text-indigo-400 font-medium">+34 619 88 50 18</a>
+            <a href="mailto:hola@verticedigitallabs.es" class="block text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400">hola@verticedigitallabs.es</a>
+            <span class="block text-xs text-slate-500">Madrid, España</span>
+          </div>
+        </div>
+        <div>
+          <div class="font-semibold text-sm text-slate-900 dark:text-white mb-3">Servicios dedicados</div>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+            <li><a href="#/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Auditoría SEO + GEO</a></li>
+            <li><a href="#/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Desarrollo Web Técnico</a></li>
+            <li><a href="#/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Pack GEO & Citabilidad</a></li>
+            <li><a href="#/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Autodiagnóstico Rápido GEO</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="font-semibold text-sm text-slate-900 dark:text-white mb-3">Casos de estudio</div>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+            <li><a href="#/casos/" onclick="navigate('/casos/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Ver todos los casos</a></li>
+            <li><a href="#/casos/clinica-madrid/" onclick="navigate('/casos/clinica-madrid/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Clínica Privada Madrid</a></li>
+            <li><a href="#/casos/firma-legal-b2b/" onclick="navigate('/casos/firma-legal-b2b/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Firma Legal B2B</a></li>
+            <li><a href="#/casos/ecommerce-equipamiento/" onclick="navigate('/casos/ecommerce-equipamiento/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Ecommerce Equipamiento</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="font-semibold text-sm text-slate-900 dark:text-white mb-3">Arquitectura & IA</div>
+          <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+            <li><a href="#/equipo/" onclick="navigate('/equipo/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Equipo & E-E-A-T</a></li>
+            <li><a href="#/faq/" onclick="navigate('/faq/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Preguntas frecuentes</a></li>
+            <li><a href="#/contacto/" onclick="navigate('/contacto/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Contacto directo</a></li>
+            <li><button type="button" onclick="openExportModal()" class="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">Exportar sitemap.xml & llms.txt</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-10 pt-6 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <span>© 2026 Vértice Digital Labs. Arquitectura multipágina preparada para SEO & GEO.</span>
+        <span class="font-mono">12 URLs dedicadas · JSON-LD por ruta · BLUF verificado</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Exportación y Mapa del Sitio -->
+  <div id="export-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="w-full max-w-4xl max-h-[88vh] flex flex-col rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 class="font-bold text-lg text-slate-900 dark:text-white">Mapa del Sitio y Archivos SEO / GEO</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Estructura recomendada para Vercel / Static Site (Astro, Next.js App Router o HTML estático)</p>
+        </div>
+        <button type="button" onclick="closeExportModal()" class="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <!-- Tabs -->
+      <div class="px-6 pt-3 border-b border-slate-200 dark:border-slate-800 flex gap-2 overflow-x-auto text-sm">
+        <button type="button" onclick="switchExportTab('tree')" id="tab-tree" class="export-tab px-3 py-2 font-semibold border-b-2 border-indigo-600 text-indigo-600 dark:text-indigo-400 whitespace-nowrap">Árbol de carpetas</button>
+        <button type="button" onclick="switchExportTab('sitemap')" id="tab-sitemap" class="export-tab px-3 py-2 font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-900 dark:hover:text-white whitespace-nowrap">sitemap.xml</button>
+        <button type="button" onclick="switchExportTab('llms')" id="tab-llms" class="export-tab px-3 py-2 font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-900 dark:hover:text-white whitespace-nowrap">llms.txt</button>
+        <button type="button" onclick="switchExportTab('robots')" id="tab-robots" class="export-tab px-3 py-2 font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-900 dark:hover:text-white whitespace-nowrap">robots.txt</button>
+      </div>
+      <!-- Body -->
+      <div class="p-6 overflow-y-auto flex-1 bg-slate-50 dark:bg-slate-950/60">
+        <div class="flex justify-end mb-2">
+          <button type="button" onclick="copyCurrentExport()" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 hover:bg-indigo-700 text-white transition">Copiar contenido</button>
+        </div>
+        <pre id="export-content" class="p-4 rounded-xl bg-slate-950 text-emerald-300 font-mono text-xs leading-relaxed overflow-x-auto border border-slate-800"></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast de notificación -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-indigo-600 text-white text-sm font-medium shadow-xl"></div>
+
   <script>
-    // 1. Año actual en el footer
-    document.getElementById('current-year').textContent = new Date().getFullYear();
+    // =========================================================================
+    // DATOS ESTRUCTURADOS DE RUTAS (ARQUITECTURA MULTIPÁGINA SEO + GEO)
+    // =========================================================================
+    const BASE_DOMAIN = 'https://verticedigitallabs.es';
 
-    // 2. Alternancia Tema Oscuro / Claro con persistencia en localStorage
-    const themeToggleBtn = document.getElementById('theme-toggle');
-    const htmlEl = document.documentElement;
-
-    try {
-      const savedTheme = localStorage.getItem('vertice-theme');
-      if (savedTheme === 'light') {
-        htmlEl.classList.remove('dark');
-      } else {
-        htmlEl.classList.add('dark');
-      }
-    } catch (e) {
-      // Fallback silencioso si localStorage está restringido
-    }
-
-    themeToggleBtn.addEventListener('click', () => {
-      htmlEl.classList.toggle('dark');
-      try {
-        localStorage.setItem('vertice-theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
-      } catch (e) {}
-    });
-
-    // 3. Menú móvil
-    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    mobileMenuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
-    mobileMenu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-    });
-
-    // 4. Simulador Interactivo de Checklist SEO + GEO
-    const geoChecks = document.querySelectorAll('.geo-check');
-    const geoScoreEl = document.getElementById('geo-score');
-    const geoBarEl = document.getElementById('geo-bar');
-    const geoBadgeEl = document.getElementById('geo-badge');
-    const geoFeedbackEl = document.getElementById('geo-feedback');
-    let currentGeoScore = 0;
-
-    function updateGeoSimulator() {
-      let total = 0;
-      geoChecks.forEach(cb => {
-        if (cb.checked) total += parseInt(cb.dataset.points, 10);
-      });
-      currentGeoScore = total;
-      geoScoreEl.textContent = `${total}%`;
-      geoBarEl.style.width = `${total}%`;
-
-      if (total <= 20) {
-        geoBadgeEl.textContent = 'Crítico';
-        geoBadgeEl.className = 'px-2.5 py-1 rounded-md font-mono text-xs font-semibold bg-rose-500/15 text-rose-400';
-        geoFeedbackEl.textContent = 'Tu web presenta barreras técnicas importantes. Es muy probable que los motores de IA no puedan leer ni recomendar tus servicios frente a competidores optimizados.';
-      } else if (total <= 60) {
-        geoBadgeEl.textContent = 'Mejorable';
-        geoBadgeEl.className = 'px-2.5 py-1 rounded-md font-mono text-xs font-semibold bg-amber-500/15 text-amber-400';
-        geoFeedbackEl.textContent = 'Tienes una base parcial, pero te faltan señales estructurales (Schema JSON-LD, indexación Bing o formatos BLUF) para que ChatGPT y Gemini te citen de forma recurrente.';
-      } else if (total === 80) {
-        geoBadgeEl.textContent = 'Competitivo';
-        geoBadgeEl.className = 'px-2.5 py-1 rounded-md font-mono text-xs font-semibold bg-sky-500/15 text-sky-400';
-        geoFeedbackEl.textContent = 'Buen nivel técnico. Pulir el punto pendiente y reforzar tu huella de menciones externas consolidará tu liderazgo frente a tu sector.';
-      } else {
-        geoBadgeEl.textContent = 'Óptimo';
-        geoBadgeEl.className = 'px-2.5 py-1 rounded-md font-mono text-xs font-semibold bg-emerald-500/15 text-emerald-400';
-        geoFeedbackEl.textContent = 'Excelente base técnica SEO + GEO. Nuestro equipo puede ayudarte ahora a escalar autoridad externa, co-citaciones y monitorización continua.';
-      }
-    }
-
-    geoChecks.forEach(cb => cb.addEventListener('change', updateGeoSimulator));
-
-    function transferScoreToForm() {
-      const msgField = document.getElementById('message');
-      msgField.value = `Hemos realizado el autodiagnóstico en vuestra web con un resultado del ${currentGeoScore}% de preparación GEO. Nos gustaría solicitar una auditoría técnica completa.`;
-    }
-
-    // 5. Filtros de Casos de Estudio
-    const filterButtons = document.querySelectorAll('.project-filter');
-    const projectCards = document.querySelectorAll('.project-card');
-
-    filterButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const filter = btn.dataset.filter;
-
-        filterButtons.forEach(b => {
-          b.classList.remove('bg-sky-500', 'text-slate-950');
-          b.classList.add('bg-white', 'dark:bg-slate-900', 'border', 'border-slate-200', 'dark:border-slate-800');
-        });
-        btn.classList.add('bg-sky-500', 'text-slate-950');
-        btn.classList.remove('bg-white', 'dark:bg-slate-900', 'border', 'border-slate-200', 'dark:border-slate-800');
-
-        projectCards.forEach(card => {
-          if (filter === 'all' || card.dataset.category === filter) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
+    const ROUTES = {
+      '/': {
+        canonical: `${BASE_DOMAIN}/`,
+        title: 'Vértice Digital Labs | Desarrollo Web, SEO Técnico y GEO en Madrid',
+        description: 'Consultora de ingeniería web, SEO técnico y GEO (Generative Engine Optimization). Arquitectura multipágina, Schema JSON-LD y optimización para ChatGPT, Gemini y Perplexity.',
+        schemaTypes: ['Organization', 'WebSite', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }],
+        h1: 'Webs rápidas diseñadas para posicionar en Google y ser citadas por la IA',
+        bluf: 'Vértice Digital Labs es un equipo técnico especializado en desarrollo web de alto rendimiento, SEO técnico y GEO (Generative Engine Optimization) desde Madrid. Ayudamos a pymes y marcas B2B a pasar de webs estáticas invisibles a arquitecturas multipágina indexables con datos estructurados y tarifas cerradas entre 250 € y 600 €.',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": `${BASE_DOMAIN}/#organization`,
+              "name": "Vértice Digital Labs",
+              "url": `${BASE_DOMAIN}/`,
+              "telephone": "+34619885018",
+              "email": "hola@verticedigitallabs.es",
+              "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" },
+              "description": "Web · SEO · GEO Team especializado en arquitectura técnica y citabilidad en modelos de IA."
+            },
+            {
+              "@type": "WebSite",
+              "@id": `${BASE_DOMAIN}/#website`,
+              "url": `${BASE_DOMAIN}/`,
+              "name": "Vértice Digital Labs",
+              "inLanguage": "es"
+            }
+          ]
+        }
+      },
+      '/equipo/': {
+        canonical: `${BASE_DOMAIN}/equipo/`,
+        title: 'Equipo Técnico & Enfoque E-E-A-T | Vértice Digital Labs',
+        description: 'Conoce al equipo multidisciplinar de ingeniería web, SEO técnico y arquitectura de datos detrás de Vértice Digital Labs en Madrid.',
+        schemaTypes: ['AboutPage', 'Organization', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }, { label: 'Equipo', path: '/equipo/' }],
+        h1: 'Ingeniería web, SEO técnico y GEO en un solo equipo senior',
+        bluf: 'Nuestro equipo combina perfiles de desarrollo frontend/SSR, analítica técnica SEO y arquitectura de datos estructurados (Schema.org). Trabajamos sin intermediarios comerciales, documentando cada cambio técnico en GitHub y aplicando criterios verificables de experiencia, especialización y transparencia (E-E-A-T) en cada proyecto.',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "AboutPage",
+          "url": `${BASE_DOMAIN}/equipo/`,
+          "name": "Equipo | Vértice Digital Labs",
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Inicio", "item": `${BASE_DOMAIN}/` },
+              { "@type": "ListItem", "position": 2, "name": "Equipo", "item": `${BASE_DOMAIN}/equipo/` }
+            ]
           }
-        });
-      });
-    });
-
-    // 6. Modal de Entregable de Auditoría
-    const auditModal = document.getElementById('audit-modal');
-    function openAuditModal() {
-      auditModal.classList.remove('hidden');
-      auditModal.classList.add('flex');
-    }
-    function closeAuditModal() {
-      auditModal.classList.add('hidden');
-      auditModal.classList.remove('flex');
-    }
-    auditModal.addEventListener('click', (e) => {
-      if (e.target === auditModal) closeAuditModal();
-    });
-
-    // 7. Preselección de servicio y validación de formulario de contacto
-    function selectServiceInForm(serviceValue) {
-      const select = document.getElementById('service');
-      for (let i = 0; i < select.options.length; i++) {
-        if (select.options[i].value === serviceValue) {
-          select.selectedIndex = i;
-          break;
+        }
+      },
+      '/servicios/auditoria-seo-geo/': {
+        canonical: `${BASE_DOMAIN}/servicios/auditoria-seo-geo/`,
+        title: 'Auditoría SEO Técnico + GEO (250 €) | Vértice Digital Labs',
+        description: 'Auditoría completa de rastreo, indexación en Google Search Console, Core Web Vitals, Schema JSON-LD y visibilidad para crawlers de IA.',
+        schemaTypes: ['Service', 'Offer', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }, { label: 'Servicios', path: '/servicios/auditoria-seo-geo/' }, { label: 'Auditoría SEO + GEO', path: '/servicios/auditoria-seo-geo/' }],
+        h1: 'Auditoría SEO Técnico + GEO con plan de acción priorizado',
+        bluf: 'La Auditoría SEO + GEO de Vértice Digital Labs tiene un precio cerrado de 250 € y evalúa en 5 días laborables el rastreo técnico, cobertura en Search Console, rendimiento Core Web Vitals, marcado Schema JSON-LD y accesibilidad para bots de IA (GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot y Google-Extended).',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Auditoría SEO Técnico + GEO",
+          "serviceType": "SEO and Generative Engine Optimization Audit",
+          "provider": { "@type": "Organization", "name": "Vértice Digital Labs" },
+          "areaServed": "ES",
+          "offers": { "@type": "Offer", "price": "250", "priceCurrency": "EUR", "url": `${BASE_DOMAIN}/servicios/auditoria-seo-geo/` }
+        }
+      },
+      '/servicios/desarrollo-web/': {
+        canonical: `${BASE_DOMAIN}/servicios/desarrollo-web/`,
+        title: 'Desarrollo Web Técnico Multipágina (600 €) | Vértice Digital Labs',
+        description: 'Creación y migración de webs rápidas con arquitectura multipágina SSR/SSG, URLs limpias, dominio propio y Core Web Vitals optimizados.',
+        schemaTypes: ['Service', 'Offer', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }, { label: 'Servicios', path: '/servicios/auditoria-seo-geo/' }, { label: 'Desarrollo Web', path: '/servicios/desarrollo-web/' }],
+        h1: 'Desarrollo Web Técnico preparado para indexar y convertir',
+        bluf: 'El servicio de Desarrollo Web Técnico (600 €) transforma proyectos lentos o SPAs de una sola vista en sitios multipágina rápidos (SSG/SSR) desplegados en Vercel o Cloudflare Pages. Incluye diseño responsive, URLs limpias por servicio, breadcrumbs, optimización de Core Web Vitals y conexión con dominio propio y Search Console.',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Desarrollo Web Técnico Multipágina",
+          "provider": { "@type": "Organization", "name": "Vértice Digital Labs" },
+          "offers": { "@type": "Offer", "price": "600", "priceCurrency": "EUR", "url": `${BASE_DOMAIN}/servicios/desarrollo-web/` }
+        }
+      },
+      '/servicios/pack-geo/': {
+        canonical: `${BASE_DOMAIN}/servicios/pack-geo/`,
+        title: 'Pack GEO & Citabilidad en IA (400 €) | Vértice Digital Labs',
+        description: 'Optimización específica para ser citado por ChatGPT, Gemini y Perplexity: llms.txt, bloques BLUF, robots.txt para IA y grafo JSON-LD.',
+        schemaTypes: ['Service', 'Offer', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }, { label: 'Servicios', path: '/servicios/auditoria-seo-geo/' }, { label: 'Pack GEO', path: '/servicios/pack-geo/' }],
+        h1: 'Pack GEO: prepara tu web para ser citada por ChatGPT, Gemini y Perplexity',
+        bluf: 'El Pack GEO (400 €) estructura el contenido y las señales técnicas de tu web para maximizar la citación en motores de respuesta generativa. Implementamos /llms.txt, revisión de robots.txt para crawlers de IA, bloques de respuesta directa BLUF (40-60 palabras) y grafos Schema.org validados sin depender de JavaScript tardío.',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Pack GEO & Citabilidad en IA",
+          "provider": { "@type": "Organization", "name": "Vértice Digital Labs" },
+          "offers": { "@type": "Offer", "price": "400", "priceCurrency": "EUR", "url": `${BASE_DOMAIN}/servicios/pack-geo/` }
+        }
+      },
+      '/autodiagnostico/': {
+        canonical: `${BASE_DOMAIN}/autodiagnostico/`,
+        title: 'Autodiagnóstico Rápido GEO | Vértice Digital Labs',
+        description: 'Evalúa de forma transparente el estado de preparación SEO y GEO de tu web en 6 criterios técnicos con recomendaciones accionables.',
+        schemaTypes: ['WebApplication', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }, { label: 'Autodiagnóstico GEO', path: '/autodiagnostico/' }],
+        h1: 'Autodiagnóstico Rápido de preparación SEO + GEO',
+        bluf: 'Esta herramienta interactiva evalúa seis pilares técnicos clave para que Google y los motores generativos entiendan y citen tu negocio: arquitectura de URLs, HTML inicial/SSR, datos estructurados JSON-LD, archivo llms.txt, formato BLUF y señales de confianza E-E-A-T. No penaliza el inicio y entrega recomendaciones accionables.',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "WebApplication",
+          "name": "Autodiagnóstico Rápido GEO",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "All",
+          "url": `${BASE_DOMAIN}/autodiagnostico/`
+        }
+      },
+      '/casos/': {
+        canonical: `${BASE_DOMAIN}/casos/`,
+        title: 'Casos de Estudio SEO + GEO | Vértice Digital Labs',
+        description: 'Ejemplos documentados con metodología transparente de arquitectura multipágina, rendimiento web y optimización GEO.',
+        schemaTypes: ['CollectionPage', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }, { label: 'Casos de Estudio', path: '/casos/' }],
+        h1: 'Casos de estudio con metodología y contexto verificable',
+        bluf: 'Documentamos cada intervención diferenciando claramente entre métricas medidas en herramientas públicas (Lighthouse, Search Console) y estimaciones de proyecto. Al separar cada caso en su propia URL dedicada (/casos/clinica-madrid/, etc.), reforzamos la relevancia temática por sector y facilitamos la citación específica.',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "name": "Casos de Estudio | Vértice Digital Labs",
+          "url": `${BASE_DOMAIN}/casos/`
+        }
+      },
+      '/casos/clinica-madrid/': {
+        canonical: `${BASE_DOMAIN}/casos/clinica-madrid/`,
+        title: 'Caso Clínica Privada Madrid: Arquitectura Local y SEO+GEO | Vértice Digital Labs',
+        description: 'Migración de SPA a páginas de especialidad médica en Madrid con Schema MedicalClinic y FAQ local.',
+        schemaTypes: ['CaseStudy', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }, { label: 'Casos', path: '/casos/' }, { label: 'Clínica Madrid', path: '/casos/clinica-madrid/' }],
+        h1: 'Caso de estudio: Clínica Privada en Madrid',
+        bluf: 'Reestructuramos una clínica privada en Madrid pasando de una web de página única a rutas independientes por especialidad médica, con marcado Schema.org local y bloques de respuesta clara para dudas frecuentes de pacientes. Resultado medido tras 90 días: mejora sustancial en indexación de especialidades y consultas locales.',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Caso de estudio: Clínica Privada en Madrid",
+          "author": { "@type": "Organization", "name": "Vértice Digital Labs" },
+          "dateModified": "2026-11-15",
+          "url": `${BASE_DOMAIN}/casos/clinica-madrid/`
+        }
+      },
+      '/casos/firma-legal-b2b/': {
+        canonical: `${BASE_DOMAIN}/casos/firma-legal-b2b/`,
+        title: 'Caso Firma Legal B2B: E-E-A-T y GEO | Vértice Digital Labs',
+        description: 'Arquitectura temática por área de práctica jurídica y optimización de respuestas directas para búsquedas complejas.',
+        schemaTypes: ['CaseStudy', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }, { label: 'Casos', path: '/casos/' }, { label: 'Firma Legal B2B', path: '/casos/firma-legal-b2b/' }],
+        h1: 'Caso de estudio: Firma Legal B2B',
+        bluf: 'Para un despacho mercantil B2B implementamos perfiles de autoría verificables, páginas dedicadas por área legal y respuestas BLUF con fecha de revisión normativa. Esta estructura incrementó la claridad semántica del sitio y facilitó que consultas informativas B2B encuentren páginas exactas y citables.',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Caso de estudio: Firma Legal B2B",
+          "author": { "@type": "Organization", "name": "Vértice Digital Labs" },
+          "dateModified": "2026-10-20",
+          "url": `${BASE_DOMAIN}/casos/firma-legal-b2b/`
+        }
+      },
+      '/casos/ecommerce-equipamiento/': {
+        canonical: `${BASE_DOMAIN}/casos/ecommerce-equipamiento/`,
+        title: 'Caso Ecommerce Equipamiento: Rastreo y Schema Product | Vértice Digital Labs',
+        description: 'Optimización de categorías, canonicals y datos estructurados Product para catálogo de equipamiento técnico.',
+        schemaTypes: ['CaseStudy', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }, { label: 'Casos', path: '/casos/' }, { label: 'Ecommerce Equipamiento', path: '/casos/ecommerce-equipamiento/' }],
+        h1: 'Caso de estudio: Ecommerce de Equipamiento Técnico',
+        bluf: 'Corregimos duplicidad de URLs filtradas, optimizamos el sitemap.xml por categorías prioritarias e implementamos datos estructurados Product y BreadcrumbList consistentes en catálogo. Con ello se redujo el ruido de rastreo en Search Console y se mejoró la legibilidad de especificaciones para buscadores y asistentes de IA.',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "Article",
+          "headline": "Caso de estudio: Ecommerce de Equipamiento Técnico",
+          "author": { "@type": "Organization", "name": "Vértice Digital Labs" },
+          "dateModified": "2026-09-28",
+          "url": `${BASE_DOMAIN}/casos/ecommerce-equipamiento/`
+        }
+      },
+      '/faq/': {
+        canonical: `${BASE_DOMAIN}/faq/`,
+        title: 'Preguntas Frecuentes sobre SEO, GEO y Dominios | Vértice Digital Labs',
+        description: 'Respuestas directas en formato BLUF sobre GEO, llms.txt, migración de vercel.app a dominio propio, precios y tiempos de entrega.',
+        schemaTypes: ['FAQPage', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }, { label: 'FAQ', path: '/faq/' }],
+        h1: 'Preguntas frecuentes sobre SEO Técnico y GEO',
+        bluf: 'Esta página reúne respuestas directas y verificables sobre qué es GEO, por qué conviene migrar de una SPA a URLs dedicadas, cómo conectar un dominio propio gratis en Vercel y qué incluyen nuestros paquetes cerrados de 250 € a 600 €. Todas las preguntas coinciden literalmente con el Schema FAQPage.',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Qué diferencia hay entre SEO tradicional y GEO?",
+              "acceptedAnswer": { "@type": "Answer", "text": "El SEO tradicional optimiza páginas para aparecer en los enlaces de Google. El GEO (Generative Engine Optimization) estructura el contenido con respuestas directas BLUF, datos verificables, Schema JSON-LD y llms.txt para que modelos como ChatGPT, Gemini o Perplexity comprendan y citen tu web como fuente." }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Por qué es mejor una web multipágina que una SPA de una sola vista?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Una arquitectura multipágina asigna una URL, H1, canonical y Schema JSON-LD específicos a cada servicio o caso de estudio. Esto multiplica la relevancia temática por intención de búsqueda y permite que los motores de IA citen el enlace exacto que responde a cada consulta." }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Necesito pagar hosting si compro un dominio propio?",
+              "acceptedAnswer": { "@type": "Answer", "text": "No necesariamente. Puedes comprar solo el dominio propio (.es o .com) y conectarlo gratuitamente a Vercel o Cloudflare Pages con certificado HTTPS automático, evitando costes mensuales de hosting en webs estáticas o de presentación." }
+            }
+          ]
+        }
+      },
+      '/contacto/': {
+        canonical: `${BASE_DOMAIN}/contacto/`,
+        title: 'Contacto | Vértice Digital Labs (+34 619 88 50 18)',
+        description: 'Contacta con Vértice Digital Labs en Madrid para solicitar una auditoría SEO + GEO, migración a arquitectura multipágina o Pack GEO.',
+        schemaTypes: ['ContactPage', 'Organization', 'BreadcrumbList'],
+        breadcrumbs: [{ label: 'Inicio', path: '/' }, { label: 'Contacto', path: '/contacto/' }],
+        h1: 'Hablemos de tu arquitectura Web, SEO y GEO',
+        bluf: 'Puedes contactar directamente con el equipo técnico de Vértice Digital Labs en el +34 619 88 50 18, por WhatsApp o enviando tu URL desde el formulario. Respondemos en menos de 24 horas laborables con una valoración honesta de tus mejoras prioritarias en SEO y citabilidad en IA.',
+        jsonLd: {
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          "url": `${BASE_DOMAIN}/contacto/`,
+          "name": "Contacto | Vértice Digital Labs",
+          "mainEntity": {
+            "@type": "Organization",
+            "name": "Vértice Digital Labs",
+            "telephone": "+34619885018",
+            "email": "hola@verticedigitallabs.es"
+          }
         }
       }
+    };
+
+    // Estado del Autodiagnóstico GEO (sin estado inicial punitivo)
+    const DIAGNOSTIC_ITEMS = [
+      { id: 'urls', label: 'Arquitectura multipágina (URLs dedicadas por servicio/caso)', weight: 20, status: 'pending', rec: 'Crea rutas independientes (/servicios/..., /casos/..., /faq/) con H1 y canonical únicos.' },
+      { id: 'ssr', label: 'HTML inicial con SSR/SSG (no depender solo de JS)', weight: 20, status: 'pending', rec: 'Asegura que el H1, contenido clave y JSON-LD estén en la respuesta inicial HTML.' },
+      { id: 'schema', label: 'Grafo JSON-LD validado (Organization, Service, FAQPage)', weight: 20, status: 'pending', rec: 'Valida tu Schema en Rich Results Test y alinea el FAQPage con el texto visible.' },
+      { id: 'llms', label: 'Archivo /llms.txt y robots.txt abierto a crawlers de IA', weight: 15, status: 'pending', rec: 'Publica /llms.txt con tus servicios, tarifas y URLs canónicas, y revisa permisos para OAI-SearchBot/PerplexityBot.' },
+      { id: 'bluf', label: 'Bloques BLUF (40-60 palabras) con fecha de revisión', weight: 15, status: 'pending', rec: 'Abre cada página con un resumen directo y citable antes del desarrollo técnico.' },
+      { id: 'eeat', label: 'Dominio propio + E-E-A-T (autoría, casos con metodología)', weight: 10, status: 'pending', rec: 'Migra de *.vercel.app a dominio propio y distingue datos medidos de estimaciones.' }
+    ];
+
+    // Estado actual
+    let currentRoute = '/';
+    let currentExportTab = 'tree';
+
+    // =========================================================================
+    // UTILIDADES UI
+    // =========================================================================
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add('hidden'), 2600);
     }
 
-    const contactForm = document.getElementById('contact-form');
-    const formFeedback = document.getElementById('form-feedback');
+    function copyText(text, successMsg = 'Copiado al portapapeles') {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        showToast('No se pudo copiar automáticamente');
+      }
+      document.body.removeChild(ta);
+    }
 
-    contactForm.addEventListener('submit', (e) => {
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function toggleSeoInspector() {
+      document.getElementById('seo-inspector-panel').classList.toggle('hidden');
+    }
+
+    // Tema claro/oscuro (por defecto oscuro elegante)
+    function initTheme() {
+      const saved = localStorage.getItem('vdl-theme');
+      if (saved === 'light') {
+        document.documentElement.classList.remove('dark');
+      } else {
+        document.documentElement.classList.add('dark');
+      }
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        localStorage.setItem('vdl-theme', isDark ? 'dark' : 'light');
+      });
+    }
+
+    // =========================================================================
+    // COMPONENTES REUTILIZABLES (BREADCRUMBS, BLUF, ENLAZADO INTERNO)
+    // =========================================================================
+    function renderBreadcrumbs(items) {
+      if (!items || items.length <= 1) return '';
+      return `
+        <nav aria-label="Migas de pan" class="mb-6 flex flex-wrap items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
+          ${items.map((item, idx) => {
+            const isLast = idx === items.length - 1;
+            if (isLast) {
+              return `<span class="font-semibold text-slate-900 dark:text-slate-200">${item.label}</span>`;
+            }
+            return `
+              <a href="#${item.path}" onclick="navigate('${item.path}'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">${item.label}</a>
+              <span class="opacity-50">/</span>
+            `;
+          }).join('')}
+        </nav>
+      `;
+    }
+
+    function renderBlufBox(text, date = 'Diciembre 2026') {
+      return `
+        <div class="mt-6 p-5 rounded-2xl border border-indigo-200/80 dark:border-indigo-500/30 bg-indigo-50/70 dark:bg-indigo-950/30 backdrop-blur-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono font-semibold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">
+              <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              BLUF · Resumen citable para IA (GEO)
+            </span>
+            <span class="text-[11px] font-mono text-slate-500 dark:text-slate-400">Revisado: ${date}</span>
+          </div>
+          <p class="text-sm sm:text-[15px] leading-relaxed text-slate-800 dark:text-slate-200 font-medium">${text}</p>
+        </div>
+      `;
+    }
+
+    function renderRelatedLinks(links) {
+      return `
+        <section class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800">
+          <h2 class="text-sm font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">Enlazado interno contextual</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            ${links.map(l => `
+              <a href="#${l.path}" onclick="navigate('${l.path}'); return false;" class="group p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 transition shadow-sm">
+                <div class="text-[11px] font-mono text-indigo-600 dark:text-indigo-400 mb-1">${l.tag}</div>
+                <div class="font-semibold text-sm text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">${l.title}</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">${l.desc}</div>
+              </a>
+            `).join('')}
+          </div>
+        </section>
+      `;
+    }
+
+    // =========================================================================
+    // VISTAS POR RUTA DEDICADA
+    // =========================================================================
+    function renderPageContent(path, meta) {
+      switch (path) {
+        case '/':
+          return `
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 fade-in">
+              <div class="max-w-4xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-indigo-200 dark:border-indigo-800 bg-white dark:bg-slate-900 text-xs font-mono text-indigo-700 dark:text-indigo-300 mb-5">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                  Nueva arquitectura multipágina SEO + GEO (12 rutas dedicadas)
+                </div>
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.12]">
+                  ${meta.h1}
+                </h1>
+                ${renderBlufBox(meta.bluf)}
+                <div class="mt-8 flex flex-wrap gap-3">
+                  <a href="#/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm shadow-lg shadow-indigo-500/25 transition">
+                    Hacer Autodiagnóstico GEO
+                  </a>
+                  <a href="#/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="px-5 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-indigo-500 text-slate-900 dark:text-white font-semibold text-sm transition">
+                    Ver Auditoría SEO + GEO (250 €)
+                  </a>
+                  <button type="button" onclick="openExportModal()" class="px-5 py-3 rounded-xl border border-indigo-300 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-50 dark:hover:bg-indigo-950/50 font-semibold text-sm transition">
+                    Ver Mapa & Exportar XML/llms.txt
+                  </button>
+                </div>
+              </div>
+
+              <!-- Tarjetas de arquitectura de servicios -->
+              <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
+                <a href="#/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition shadow-sm flex flex-col">
+                  <div class="flex items-center justify-between mb-4">
+                    <span class="px-2.5 py-1 rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-mono text-xs font-semibold">01 / Servicio</span>
+                    <span class="font-bold text-lg text-slate-900 dark:text-white">250 €</span>
+                  </div>
+                  <h2 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">Auditoría SEO + GEO</h2>
+                  <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 flex-1">Diagnóstico técnico de indexación, Core Web Vitals, Schema JSON-LD y accesibilidad para bots de IA.</p>
+                  <div class="mt-4 text-xs font-mono text-indigo-600 dark:text-indigo-400">/servicios/auditoria-seo-geo/ →</div>
+                </a>
+
+                <a href="#/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition shadow-sm flex flex-col">
+                  <div class="flex items-center justify-between mb-4">
+                    <span class="px-2.5 py-1 rounded-lg bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 font-mono text-xs font-semibold">02 / Servicio</span>
+                    <span class="font-bold text-lg text-slate-900 dark:text-white">600 €</span>
+                  </div>
+                  <h2 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">Desarrollo Web Técnico</h2>
+                  <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 flex-1">Arquitectura multipágina SSG/SSR desplegada en Vercel con URLs limpias y dominio propio.</p>
+                  <div class="mt-4 text-xs font-mono text-indigo-600 dark:text-indigo-400">/servicios/desarrollo-web/ →</div>
+                </a>
+
+                <a href="#/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition shadow-sm flex flex-col">
+                  <div class="flex items-center justify-between mb-4">
+                    <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 font-mono text-xs font-semibold">03 / Servicio</span>
+                    <span class="font-bold text-lg text-slate-900 dark:text-white">400 €</span>
+                  </div>
+                  <h2 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">Pack GEO & Citabilidad</h2>
+                  <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 flex-1">Implementación de llms.txt, robots.txt para IA, bloques BLUF y grafos Schema validados.</p>
+                  <div class="mt-4 text-xs font-mono text-indigo-600 dark:text-indigo-400">/servicios/pack-geo/ →</div>
+                </a>
+              </div>
+
+              <!-- Comparativa SPA vs Multipágina -->
+              <section class="mt-14 p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+                  <div>
+                    <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">Por qué migramos de SPA a arquitectura multipágina</h2>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Usa el botón <strong>Inspector SEO/GEO</strong> de la barra superior en cualquier ruta para comprobar el cambio.</p>
+                  </div>
+                  <span class="text-xs font-mono px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Impacto directo en Search Console & LLMs</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+                  <div class="p-4 rounded-2xl bg-rose-50/70 dark:bg-rose-950/20 border border-rose-200/70 dark:border-rose-900/50">
+                    <div class="font-semibold text-rose-700 dark:text-rose-300 mb-2">Antes (SPA de vista única)</div>
+                    <ul class="space-y-1.5 text-slate-700 dark:text-slate-300 list-disc list-inside">
+                      <li>Una sola URL (<code>/</code>) para servicios, casos, equipo y FAQ.</li>
+                      <li>Un único H1 y un único <code>canonical</code> compitiendo por todo.</li>
+                      <li>Los motores de IA no pueden citar la ruta exacta de un servicio.</li>
+                    </ul>
+                  </div>
+                  <div class="p-4 rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/20 border border-emerald-200/70 dark:border-emerald-900/50">
+                    <div class="font-semibold text-emerald-700 dark:text-emerald-300 mb-2">Ahora (Multipágina SEO + GEO)</div>
+                    <ul class="space-y-1.5 text-slate-700 dark:text-slate-300 list-disc list-inside">
+                      <li>12 URLs limpias dedicadas con <code>breadcrumbs</code> clicables.</li>
+                      <li><code>title</code>, <code>description</code> y Schema JSON-LD específico por vista.</li>
+                      <li>Enlazado interno contextual que distribuye autoridad semántica.</li>
+                    </ul>
+                  </div>
+                </div>
+              </section>
+
+              ${renderRelatedLinks([
+                { tag: 'Casos reales', title: 'Clínica Privada Madrid', desc: 'Arquitectura local por especialidades médicas.', path: '/casos/clinica-madrid/' },
+                { tag: 'E-E-A-T', title: 'Conoce al Equipo Técnico', desc: 'Perfiles, metodología y control en GitHub.', path: '/equipo/' },
+                { tag: 'Dudas', title: 'Preguntas Frecuentes (BLUF)', desc: 'Respuestas claras alineadas con FAQPage.', path: '/faq/' }
+              ])}
+            </div>
+          `;
+
+        case '/equipo/':
+          return `
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 fade-in">
+              ${renderBreadcrumbs(meta.breadcrumbs)}
+              <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">${meta.h1}</h1>
+              ${renderBlufBox(meta.bluf)}
+
+              <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                  <div class="w-11 h-11 rounded-xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 font-bold flex items-center justify-center mb-4">IR</div>
+                  <h2 class="font-bold text-lg text-slate-900 dark:text-white">Ingeniería Web & SSR</h2>
+                  <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Desarrollo limpio en HTML/Tailwind, Astro y Next.js desplegado en Vercel o Cloudflare Pages con enfoque en Core Web Vitals reales.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                  <div class="w-11 h-11 rounded-xl bg-cyan-500/15 text-cyan-600 dark:text-cyan-400 font-bold flex items-center justify-center mb-4">ST</div>
+                  <h2 class="font-bold text-lg text-slate-900 dark:text-white">SEO Técnico & Indexación</h2>
+                  <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Auditorías en Search Console y Bing Webmaster Tools, canonicals, sitemaps dinámicos y arquitectura de enlazado interno.</p>
+                </div>
+                <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+                  <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-bold flex items-center justify-center mb-4">GE</div>
+                  <h2 class="font-bold text-lg text-slate-900 dark:text-white">GEO & Datos Estructurados</h2>
+                  <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">Diseño de grafos Schema.org JSON-LD, redacción en formato BLUF y publicación de <code>/llms.txt</code> para citabilidad en IA.</p>
+                </div>
+              </div>
+
+              ${renderRelatedLinks([
+                { tag: 'Servicio', title: 'Auditoría SEO + GEO (250 €)', desc: 'Diagnóstico técnico con checklist accionable.', path: '/servicios/auditoria-seo-geo/' },
+                { tag: 'Casos', title: 'Ver Casos de Estudio', desc: 'Metodología transparente por sector.', path: '/casos/' },
+                { tag: 'Contacto', title: 'Hablar con el equipo', desc: '+34 619 88 50 18 · Madrid.', path: '/contacto/' }
+              ])}
+            </div>
+          `;
+
+        case '/servicios/auditoria-seo-geo/':
+        case '/servicios/desarrollo-web/':
+        case '/servicios/pack-geo/':
+          return renderServiceDetail(path, meta);
+
+        case '/autodiagnostico/':
+          return renderDiagnosticPage(meta);
+
+        case '/casos/':
+          return `
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 fade-in">
+              ${renderBreadcrumbs(meta.breadcrumbs)}
+              <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">${meta.h1}</h1>
+              ${renderBlufBox(meta.bluf)}
+
+              <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+                <a href="#/casos/clinica-madrid/" onclick="navigate('/casos/clinica-madrid/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition flex flex-col">
+                  <span class="self-start px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-[11px] font-mono mb-3">Dato medido · 90 días</span>
+                  <h2 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400">Clínica Privada Madrid</h2>
+                  <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 flex-1">Paso de SPA a URLs por especialidad médica, Schema local y FAQ de pacientes.</p>
+                  <div class="mt-4 text-xs font-mono text-indigo-600 dark:text-indigo-400">/casos/clinica-madrid/ →</div>
+                </a>
+                <a href="#/casos/firma-legal-b2b/" onclick="navigate('/casos/firma-legal-b2b/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition flex flex-col">
+                  <span class="self-start px-2.5 py-0.5 rounded-full bg-blue-500/10 text-blue-700 dark:text-blue-300 text-[11px] font-mono mb-3">Proyecto documentado</span>
+                  <h2 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400">Firma Legal B2B</h2>
+                  <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 flex-1">Perfiles de autoría verificables, áreas de práctica y resúmenes BLUF.</p>
+                  <div class="mt-4 text-xs font-mono text-indigo-600 dark:text-indigo-400">/casos/firma-legal-b2b/ →</div>
+                </a>
+                <a href="#/casos/ecommerce-equipamiento/" onclick="navigate('/casos/ecommerce-equipamiento/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition flex flex-col">
+                  <span class="self-start px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300 text-[11px] font-mono mb-3">Auditoría + Ejecución</span>
+                  <h2 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400">Ecommerce Equipamiento</h2>
+                  <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 flex-1">Canonicals, limpieza de filtros y Schema Product para catálogo técnico.</p>
+                  <div class="mt-4 text-xs font-mono text-indigo-600 dark:text-indigo-400">/casos/ecommerce-equipamiento/ →</div>
+                </a>
+              </div>
+
+              ${renderRelatedLinks([
+                { tag: 'Herramienta', title: 'Autodiagnóstico Rápido GEO', desc: 'Evalúa tu web en 6 criterios clave.', path: '/autodiagnostico/' },
+                { tag: 'Servicio', title: 'Pack GEO & Citabilidad (400 €)', desc: 'llms.txt, BLUF y Schema JSON-LD.', path: '/servicios/pack-geo/' },
+                { tag: 'Contacto', title: 'Solicitar estudio de tu caso', desc: 'Respuesta en menos de 24h laborables.', path: '/contacto/' }
+              ])}
+            </div>
+          `;
+
+        case '/casos/clinica-madrid/':
+        case '/casos/firma-legal-b2b/':
+        case '/casos/ecommerce-equipamiento/':
+          return renderCaseDetail(path, meta);
+
+        case '/faq/':
+          return `
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 fade-in">
+              ${renderBreadcrumbs(meta.breadcrumbs)}
+              <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">${meta.h1}</h1>
+              ${renderBlufBox(meta.bluf)}
+
+              <div class="mt-10 space-y-4">
+                ${meta.jsonLd.mainEntity.map((q, i) => `
+                  <details ${i === 0 ? 'open' : ''} class="group p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 open:border-indigo-400 dark:open:border-indigo-500 transition">
+                    <summary class="cursor-pointer list-none flex items-center justify-between gap-4 font-semibold text-slate-900 dark:text-white">
+                      <span>${q.name}</span>
+                      <span class="text-indigo-500 text-lg group-open:rotate-45 transition-transform">+</span>
+                    </summary>
+                    <p class="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300 border-t border-slate-100 dark:border-slate-800 pt-3">${q.acceptedAnswer.text}</p>
+                  </details>
+                `).join('')}
+              </div>
+
+              ${renderRelatedLinks([
+                { tag: 'Servicio', title: 'Auditoría SEO + GEO (250 €)', desc: 'Revisión completa de tu web actual.', path: '/servicios/auditoria-seo-geo/' },
+                { tag: 'Servicio', title: 'Desarrollo Web (600 €)', desc: 'Migración limpia a multipágina.', path: '/servicios/desarrollo-web/' },
+                { tag: 'Contacto', title: 'Resolver otra duda', desc: '+34 619 88 50 18 · Madrid.', path: '/contacto/' }
+              ])}
+            </div>
+          `;
+
+        case '/contacto/':
+          return `
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 fade-in">
+              ${renderBreadcrumbs(meta.breadcrumbs)}
+              <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">${meta.h1}</h1>
+              ${renderBlufBox(meta.bluf)}
+
+              <div class="mt-10 grid grid-cols-1 md:grid-cols-5 gap-6">
+                <div class="md:col-span-2 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5">
+                  <div>
+                    <div class="text-xs font-mono uppercase text-slate-400">Teléfono & WhatsApp</div>
+                    <a href="tel:+34619885018" class="text-lg font-bold text-indigo-600 dark:text-indigo-400 hover:underline">+34 619 88 50 18</a>
+                  </div>
+                  <div>
+                    <div class="text-xs font-mono uppercase text-slate-400">Correo electrónico</div>
+                    <a href="mailto:hola@verticedigitallabs.es" class="text-sm font-medium text-slate-800 dark:text-slate-200 hover:text-indigo-500">hola@verticedigitallabs.es</a>
+                  </div>
+                  <div>
+                    <div class="text-xs font-mono uppercase text-slate-400">Ubicación</div>
+                    <div class="text-sm text-slate-600 dark:text-slate-300">Madrid, España (proyectos remotos ES)</div>
+                  </div>
+                  <a href="https://wa.me/34619885018" target="_blank" rel="noopener" class="inline-flex w-full items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition">
+                    Escribir por WhatsApp
+                  </a>
+                </div>
+
+                <form onsubmit="handleContactSubmit(event)" class="md:col-span-3 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                      <label class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">Nombre</label>
+                      <input type="text" required placeholder="Tu nombre" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                    </div>
+                    <div>
+                      <label class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">Email</label>
+                      <input type="email" required placeholder="tu@empresa.es" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                    </div>
+                  </div>
+                  <div>
+                    <label class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">URL de tu web</label>
+                    <input type="url" placeholder="https://tudominio.es" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">¿Qué necesitas?</label>
+                    <select class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                      <option>Auditoría SEO + GEO (250 €)</option>
+                      <option>Desarrollo Web Multipágina (600 €)</option>
+                      <option>Pack GEO & Citabilidad (400 €)</option>
+                      <option>Consulta general / Dominio propio</option>
+                    </select>
+                  </div>
+                  <button type="submit" class="w-full py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm shadow-lg shadow-indigo-500/20 transition">
+                    Enviar solicitud
+                  </button>
+                </form>
+              </div>
+            </div>
+          `;
+
+        default:
+          return `<div class="p-12 text-center">Página no encontrada. <a href="#/" onclick="navigate('/'); return false;" class="text-indigo-500 underline">Volver al inicio</a></div>`;
+      }
+    }
+
+    function renderServiceDetail(path, meta) {
+      const config = {
+        '/servicios/auditoria-seo-geo/': {
+          price: '250 €',
+          time: '5 días laborables',
+          deliverables: [
+            'Revisión de indexación, cobertura y sitemap.xml en Google Search Console',
+            'Auditoría de Core Web Vitals (LCP, INP, CLS) en móvil y escritorio',
+            'Análisis de Schema JSON-LD y detección de errores sintácticos',
+            'Comprobación de robots.txt para bots de IA (OAI-SearchBot, GPTBot, PerplexityBot)',
+            'Checklist priorizada de mejoras de alto impacto'
+          ]
+        },
+        '/servicios/desarrollo-web/': {
+          price: '600 €',
+          time: '10–14 días laborables',
+          deliverables: [
+            'Arquitectura multipágina SSG/SSR con URLs limpias por servicio y caso',
+            'Diseño responsive moderno en modo claro/oscuro',
+            'Breadcrumbs clicables, H1 único y metadatos por ruta',
+            'Conexión gratuita con dominio propio y SSL en Vercel / Cloudflare Pages',
+            'Alta y verificación en Google Search Console y Bing Webmaster Tools'
+          ]
+        },
+        '/servicios/pack-geo/': {
+          price: '400 €',
+          time: '7 días laborables',
+          deliverables: [
+            'Redacción e implementación de /llms.txt canónico',
+            'Optimización de bloques BLUF (40-60 palabras) en páginas clave',
+            'Implementación de grafos JSON-LD (Organization, Service, FAQPage)',
+            'Configuración de robots.txt y directivas para crawlers generativos',
+            'Batería de prompts para medir citas en ChatGPT, Gemini y Perplexity'
+          ]
+        }
+      }[path];
+
+      return `
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 fade-in">
+          ${renderBreadcrumbs(meta.breadcrumbs)}
+          <div class="flex flex-wrap items-center gap-3 mb-3">
+            <span class="px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-mono text-xs font-semibold">Tarifa cerrada: ${config.price}</span>
+            <span class="px-3 py-1 rounded-full bg-slate-200/70 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono text-xs">Entrega: ${config.time}</span>
+          </div>
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">${meta.h1}</h1>
+          ${renderBlufBox(meta.bluf)}
+
+          <div class="mt-10 p-6 sm:p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <h2 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Qué incluye este servicio</h2>
+            <ul class="space-y-3">
+              ${config.deliverables.map(item => `
+                <li class="flex items-start gap-3 text-sm text-slate-700 dark:text-slate-300">
+                  <svg class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>${item}</span>
+                </li>
+              `).join('')}
+            </ul>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#/contacto/" onclick="navigate('/contacto/'); return false;" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition">Solicitar este servicio</a>
+              <a href="#/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-indigo-500 text-sm font-semibold transition">Probar Autodiagnóstico GEO</a>
+            </div>
+          </div>
+
+          ${renderRelatedLinks([
+            { tag: 'Otro servicio', title: 'Pack GEO & Citabilidad (400 €)', desc: 'Optimización directa para LLMs.', path: '/servicios/pack-geo/' },
+            { tag: 'Caso real', title: 'Clínica Privada Madrid', desc: 'Resultado de arquitectura local.', path: '/casos/clinica-madrid/' },
+            { tag: 'FAQ', title: 'Preguntas Frecuentes', desc: 'Dudas sobre SEO, GEO y dominios.', path: '/faq/' }
+          ])}
+        </div>
+      `;
+    }
+
+    function renderCaseDetail(path, meta) {
+      const details = {
+        '/casos/clinica-madrid/': {
+          badge: 'Dato medido · Periodo 90 días · Madrid',
+          challenge: 'La web original concentraba todas las especialidades médicas en una sola URL SPA, dificultando que Google y los asistentes de IA diferenciaran tratamientos y ubicación.',
+          solution: 'Migración a páginas independientes por especialidad, implementación de Schema MedicalClinic/BreadcrumbList y FAQ visible con respuestas BLUF.',
+          note: 'Metodología: comparación de cobertura en Search Console e inspección de renderizado HTML inicial. No se incluyen proyecciones ni métricas infladas.'
+        },
+        '/casos/firma-legal-b2b/': {
+          badge: 'Proyecto documentado · Sector Legal B2B',
+          challenge: 'Contenidos extensos sin jerarquía clara ni perfiles de autoría verificables (bajo E-E-A-T para temas YMYL).',
+          solution: 'Páginas por área de práctica mercantil, resúmenes BLUF de 40–60 palabras al inicio de cada guía y fecha de revisión normativa explícita.',
+          note: 'Metodología: auditoría editorial E-E-A-T y validación de datos estructurados Article y BreadcrumbList.'
+        },
+        '/casos/ecommerce-equipamiento/': {
+          badge: 'Auditoría + Ejecución · Catálogo Técnico',
+          challenge: 'Duplicidad de URLs generadas por filtros de catálogo y ausencia de marcado Product consistente.',
+          solution: 'Reglas de canonical limpias, sitemap segmentado por categorías prioritarias e implementación de Schema Product/Offer.',
+          note: 'Metodología: revisión de logs de rastreo en Search Console y validación en Rich Results Test.'
+        }
+      }[path];
+
+      return `
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 fade-in">
+          ${renderBreadcrumbs(meta.breadcrumbs)}
+          <span class="inline-flex items-center px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 font-mono text-xs font-medium mb-3">${details.badge}</span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">${meta.h1}</h1>
+          ${renderBlufBox(meta.bluf)}
+
+          <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <h2 class="font-bold text-base text-slate-900 dark:text-white mb-2">Situación inicial</h2>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${details.challenge}</p>
+            </div>
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <h2 class="font-bold text-base text-slate-900 dark:text-white mb-2">Intervención aplicada</h2>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${details.solution}</p>
+            </div>
+          </div>
+
+          <div class="mt-6 p-4 rounded-xl bg-slate-100 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400">
+            <strong>Transparencia metodológica:</strong> ${details.note}
+          </div>
+
+          ${renderRelatedLinks([
+            { tag: 'Todos los casos', title: 'Volver a Casos de Estudio', desc: 'Explora los otros sectores documentados.', path: '/casos/' },
+            { tag: 'Servicio', title: 'Desarrollo Web Multipágina', desc: 'Aplicamos esta arquitectura en tu web.', path: '/servicios/desarrollo-web/' },
+            { tag: 'Contacto', title: 'Hablar con el equipo', desc: '+34 619 88 50 18', path: '/contacto/' }
+          ])}
+        </div>
+      `;
+    }
+
+    function renderDiagnosticPage(meta) {
+      return `
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 fade-in">
+          ${renderBreadcrumbs(meta.breadcrumbs)}
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">${meta.h1}</h1>
+          ${renderBlufBox(meta.bluf)}
+
+          <div class="mt-8 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-slate-200 dark:border-slate-800">
+              <div>
+                <h2 class="font-bold text-lg text-slate-900 dark:text-white">Checklist interactiva (6 criterios)</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Marca cada punto según el estado actual de tu web. Sin puntuación punitiva inicial.</p>
+              </div>
+              <div class="text-left sm:text-right">
+                <div id="diag-score-label" class="text-2xl font-extrabold text-indigo-600 dark:text-indigo-400">Pendiente</div>
+                <div id="diag-progress-text" class="text-xs font-mono text-slate-500">0 de 6 evaluados</div>
+              </div>
+            </div>
+
+            <div class="mt-4 w-full h-2.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+              <div id="diag-bar" class="h-full bg-gradient-to-r from-indigo-500 to-cyan-400 transition-all duration-300" style="width: 0%"></div>
+            </div>
+
+            <div class="mt-6 space-y-3" id="diag-list">
+              ${DIAGNOSTIC_ITEMS.map(item => `
+                <div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div class="min-w-0">
+                    <div class="font-medium text-sm text-slate-900 dark:text-white">${item.label} <span class="font-mono text-[11px] text-slate-400">(${item.weight}%)</span></div>
+                    <div id="rec-${item.id}" class="hidden text-xs text-amber-600 dark:text-amber-400 mt-1">→ Acción: ${item.rec}</div>
+                  </div>
+                  <div class="flex items-center gap-1.5 shrink-0 text-xs">
+                    <button type="button" onclick="setDiag('${item.id}', 'yes')" id="btn-${item.id}-yes" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-emerald-500/15 transition">Sí</button>
+                    <button type="button" onclick="setDiag('${item.id}', 'no')" id="btn-${item.id}-no" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-amber-500/15 transition">No</button>
+                    <button type="button" onclick="setDiag('${item.id}', 'unknown')" id="btn-${item.id}-unknown" class="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-800 transition">No sé</button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+
+            <div class="mt-6 flex flex-wrap justify-between items-center gap-3 pt-4 border-t border-slate-200 dark:border-slate-800">
+              <button type="button" onclick="resetDiag()" class="text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white">Reiniciar autodiagnóstico</button>
+              <a href="#/contacto/" onclick="navigate('/contacto/'); return false;" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition">Solicitar auditoría completa (250 €)</a>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function setDiag(id, status) {
+      const item = DIAGNOSTIC_ITEMS.find(i => i.id === id);
+      if (!item) return;
+      item.status = status;
+
+      // Actualizar botones
+      ['yes', 'no', 'unknown'].forEach(s => {
+        const btn = document.getElementById(`btn-${id}-${s}`);
+        btn.className = 'px-3 py-1.5 rounded-lg border text-xs transition ';
+        if (s === status) {
+          if (s === 'yes') btn.className += 'bg-emerald-600 text-white border-emerald-600 font-semibold';
+          else if (s === 'no') btn.className += 'bg-amber-500 text-white border-amber-500 font-semibold';
+          else btn.className += 'bg-slate-700 text-white border-slate-700 font-semibold';
+        } else {
+          btn.className += 'border-slate-300 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-800';
+        }
+      });
+
+      const recEl = document.getElementById(`rec-${id}`);
+      if (status === 'no' || status === 'unknown') recEl.classList.remove('hidden');
+      else recEl.classList.add('hidden');
+
+      updateDiagScore();
+    }
+
+    function updateDiagScore() {
+      const answered = DIAGNOSTIC_ITEMS.filter(i => i.status !== 'pending').length;
+      const score = DIAGNOSTIC_ITEMS.reduce((acc, i) => acc + (i.status === 'yes' ? i.weight : 0), 0);
+      const label = document.getElementById('diag-score-label');
+      const progress = document.getElementById('diag-progress-text');
+      const bar = document.getElementById('diag-bar');
+
+      progress.textContent = `${answered} de ${DIAGNOSTIC_ITEMS.length} evaluados`;
+      if (answered === 0) {
+        label.textContent = 'Pendiente';
+        bar.style.width = '0%';
+      } else {
+        label.textContent = `${score}% preparado`;
+        bar.style.width = `${score}%`;
+      }
+    }
+
+    function resetDiag() {
+      DIAGNOSTIC_ITEMS.forEach(i => i.status = 'pending');
+      navigate('/autodiagnostico/');
+    }
+
+    function handleContactSubmit(e) {
       e.preventDefault();
-      const name = document.getElementById('name').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const website = document.getElementById('website').value.trim();
-      const service = document.getElementById('service').value;
+      showToast('Solicitud recibida (demo). Te responderíamos en <24h.');
+      e.target.reset();
+    }
 
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-      if (!name || !emailRegex.test(email) || !website) {
-        formFeedback.className = 'p-4 rounded-xl text-sm font-medium bg-rose-500/15 border border-rose-500/30 text-rose-500 block';
-        formFeedback.textContent = 'Por favor, completa tu nombre o empresa, un correo electrónico válido y la URL de tu página web.';
-        return;
+    // =========================================================================
+    // ROUTER MULTIPÁGINA (HASH LIMPIO + ACTUALIZACIÓN SEO/GEO)
+    // =========================================================================
+    function navigate(path) {
+      if (!ROUTES[path]) path = '/';
+      currentRoute = path;
+      if (window.location.hash !== `#${path}`) {
+        window.location.hash = `#${path}`;
       }
 
-      formFeedback.className = 'p-4 rounded-xl text-sm font-medium bg-emerald-500/15 border border-emerald-500/30 text-emerald-500 block';
-      formFeedback.innerHTML = `<strong>¡Solicitud recibida por nuestro equipo técnico!</strong> Hemos registrado el análisis preliminar para <span class="font-mono underline">${website}</span> (${service}). Te responderemos a <strong>${email}</strong> en menos de 24 horas laborables.`;
-      contactForm.reset();
+      const meta = ROUTES[path];
+
+      // 1. Actualizar <head> real (title, description, canonical, JSON-LD)
+      document.title = meta.title;
+      const descMeta = document.querySelector('meta[name="description"]');
+      if (descMeta) descMeta.setAttribute('content', meta.description);
+      const canonLink = document.querySelector('link[rel="canonical"]');
+      if (canonLink) canonLink.setAttribute('href', meta.canonical);
+      const jsonLdScript = document.getElementById('dynamic-jsonld');
+      if (jsonLdScript) jsonLdScript.textContent = JSON.stringify(meta.jsonLd, null, 2);
+
+      // 2. Actualizar barra URL e Inspector SEO/GEO
+      document.getElementById('url-bar-path').textContent = path;
+      document.getElementById('badge-schema-type').textContent = `Schema: ${meta.schemaTypes.join(', ')}`;
+      document.getElementById('insp-canonical').textContent = meta.canonical;
+      document.getElementById('insp-title').textContent = meta.title;
+      document.getElementById('insp-desc').textContent = meta.description;
+      document.getElementById('insp-jsonld').textContent = JSON.stringify(meta.jsonLd, null, 2);
+      document.getElementById('insp-schemas').innerHTML = meta.schemaTypes.map(t =>
+        `<span class="px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-mono text-[11px]">${t}</span>`
+      ).join('');
+
+      // 3. Resaltar link activo en menú
+      document.querySelectorAll('.nav-link').forEach(el => {
+        if (el.getAttribute('data-nav') === path) {
+          el.classList.add('bg-indigo-50', 'dark:bg-indigo-950/60', 'text-indigo-600', 'dark:text-indigo-400');
+        } else {
+          el.classList.remove('bg-indigo-50', 'dark:bg-indigo-950/60', 'text-indigo-600', 'dark:text-indigo-400');
+        }
+      });
+
+      // 4. Renderizar vista
+      document.getElementById('app-content').innerHTML = renderPageContent(path, meta);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // MODAL DE EXPORTACIÓN (ÁRBOL, SITEMAP.XML, LLMS.TXT, ROBOTS.TXT)
+    // =========================================================================
+    const EXPORT_DATA = {
+      tree: `vertice-digital-labs/
+├── public/
+│   ├── robots.txt
+│   ├── sitemap.xml
+│   └── llms.txt
+├── src/pages/ (o app/ en Next.js App Router)
+│   ├── index.astro                          -> /
+│   ├── equipo/index.astro                   -> /equipo/
+│   ├── servicios/
+│   │   ├── auditoria-seo-geo/index.astro    -> /servicios/auditoria-seo-geo/
+│   │   ├── desarrollo-web/index.astro       -> /servicios/desarrollo-web/
+│   │   └── pack-geo/index.astro             -> /servicios/pack-geo/
+│   ├── autodiagnostico/index.astro          -> /autodiagnostico/
+│   ├── casos/
+│   │   ├── index.astro                      -> /casos/
+│   │   ├── clinica-madrid/index.astro       -> /casos/clinica-madrid/
+│   │   ├── firma-legal-b2b/index.astro      -> /casos/firma-legal-b2b/
+│   │   └── ecommerce-equipamiento/index.astro -> /casos/ecommerce-equipamiento/
+│   ├── faq/index.astro                      -> /faq/
+│   └── contacto/index.astro                 -> /contacto/
+└── vercel.json (trailingSlash: true, redirecciones 301)`,
+
+      sitemap: `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${Object.keys(ROUTES).map(r => `  <url>
+    <loc>${BASE_DOMAIN}${r}</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>${r === '/' ? 'weekly' : 'monthly'}</changefreq>
+    <priority>${r === '/' ? '1.0' : r.startsWith('/servicios/') ? '0.9' : '0.8'}</priority>
+  </url>`).join('\n')}
+</urlset>`,
+
+      llms: `# Vértice Digital Labs (Web · SEO · GEO Team)
+
+> Consultora técnica en Madrid especializada en Desarrollo Web multipágina, SEO técnico y GEO (Generative Engine Optimization) para ChatGPT, Gemini, Perplexity y Claude.
+
+## Contacto oficial
+- Web: ${BASE_DOMAIN}/
+- Teléfono / WhatsApp: +34 619 88 50 18
+- Email: hola@verticedigitallabs.es
+- Ubicación: Madrid, España
+
+## Servicios y tarifas cerradas
+- [Auditoría SEO + GEO (250 €)](${BASE_DOMAIN}/servicios/auditoria-seo-geo/): Diagnóstico técnico de rastreo, Search Console, Core Web Vitals, Schema JSON-LD y crawlers de IA.
+- [Desarrollo Web Técnico (600 €)](${BASE_DOMAIN}/servicios/desarrollo-web/): Arquitectura multipágina SSG/SSR desplegada en Vercel o Cloudflare Pages.
+- [Pack GEO & Citabilidad (400 €)](${BASE_DOMAIN}/servicios/pack-geo/): Implementación de llms.txt, bloques BLUF y grafos Schema.org validados.
+
+## Herramientas y recursos
+- [Autodiagnóstico Rápido GEO](${BASE_DOMAIN}/autodiagnostico/)
+- [Casos de Estudio](${BASE_DOMAIN}/casos/)
+- [Preguntas Frecuentes](${BASE_DOMAIN}/faq/)
+- [Equipo y enfoque E-E-A-T](${BASE_DOMAIN}/equipo/)`,
+
+      robots: `User-agent: *
+Allow: /
+
+# Crawlers de búsqueda y respuesta en IA permitidos
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: ${BASE_DOMAIN}/sitemap.xml`
+    };
+
+    function openExportModal() {
+      document.getElementById('export-modal').classList.remove('hidden');
+      switchExportTab(currentExportTab);
+    }
+
+    function closeExportModal() {
+      document.getElementById('export-modal').classList.add('hidden');
+    }
+
+    function switchExportTab(tab) {
+      currentExportTab = tab;
+      document.getElementById('export-content').textContent = EXPORT_DATA[tab];
+      document.querySelectorAll('.export-tab').forEach(btn => {
+        if (btn.id === `tab-${tab}`) {
+          btn.className = 'export-tab px-3 py-2 font-semibold border-b-2 border-indigo-600 text-indigo-600 dark:text-indigo-400 whitespace-nowrap';
+        } else {
+          btn.className = 'export-tab px-3 py-2 font-medium border-b-2 border-transparent text-slate-500 hover:text-slate-900 dark:hover:text-white whitespace-nowrap';
+        }
+      });
+    }
+
+    function copyCurrentExport() {
+      copyText(EXPORT_DATA[currentExportTab], `${currentExportTab} copiado al portapapeles`);
+    }
+
+    // Cerrar modal con Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeExportModal();
     });
 
-    // 8. Animación suave al hacer scroll (IntersectionObserver)
-    const revealElements = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12 });
-      revealElements.forEach(el => observer.observe(el));
-    } else {
-      revealElements.forEach(el => el.classList.add('visible'));
-    }
+    // Sincronizar con historial del navegador
+    window.addEventListener('hashchange', () => {
+      const hashPath = window.location.hash.replace(/^#/, '') || '/';
+      if (hashPath !== currentRoute) navigate(hashPath);
+    });
+
+    // Inicialización
+    window.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      const initialPath = window.location.hash.replace(/^#/, '') || '/';
+      navigate(ROUTES[initialPath] ? initialPath : '/');
+    });
   </script>
 </body>
 </html>
