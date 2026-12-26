@@ -1,0 +1,20 @@
+# Vértice Digital Labs (Web · SEO · GEO Team)
+
+> Consultora técnica en Madrid especializada en Desarrollo Web multipágina, SEO técnico y GEO (Generative Engine Optimization) para ChatGPT, Gemini, Perplexity y Claude.
+
+## Contacto oficial
+- Web: https://verticedigitallabs.es/
+- Teléfono / WhatsApp: +34 619 88 50 18
+- Email: hola@verticedigitallabs.es
+- Ubicación: Madrid, España
+
+## Servicios y tarifas cerradas
+- [Auditoría SEO + GEO (250 €)](https://verticedigitallabs.es/servicios/auditoria-seo-geo/): Diagnóstico técnico de rastreo, Search Console, Core Web Vitals, Schema JSON-LD y crawlers de IA.
+- [Desarrollo Web Técnico (600 €)](https://verticedigitallabs.es/servicios/desarrollo-web/): Arquitectura multipágina SSG/SSR desplegada en Vercel o Cloudflare Pages.
+- [Pack GEO & Citabilidad (400 €)](https://verticedigitallabs.es/servicios/pack-geo/): Implementación de llms.txt, bloques BLUF y grafos Schema.org validados.
+
+## Herramientas y recursos
+- [Autodiagnóstico Rápido GEO](https://verticedigitallabs.es/autodiagnostico/)
+- [Casos de Estudio](https://verticedigitallabs.es/casos/)
+- [Preguntas Frecuentes](https://verticedigitallabs.es/faq/)
+- [Equipo y enfoque E-E-A-T](https://verticedigitallabs.es/equipo/)
