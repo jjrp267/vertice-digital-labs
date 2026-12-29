@@ -23,12 +23,12 @@
           },
           colors: {
             brand: {
-              50: '#eef2ff',
-              100: '#e0e7ff',
-              400: '#818cf8',
-              500: '#6366f1',
-              600: '#4f46e5',
-              700: '#4338ca'
+              50: 'eef2ff',
+              100: 'e0e7ff',
+              400: '818cf8',
+              500: '6366f1',
+              600: '4f46e5',
+              700: '4338ca'
             }
           }
         }
@@ -66,7 +66,7 @@
   <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
       <!-- Logo -->
-      <a href="#/" onclick="navigate('/'); return false;" class="flex items-center gap-2.5 group shrink-0">
+      <a href="/" onclick="navigate('/'); return false;" class="flex items-center gap-2.5 group shrink-0">
         <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-cyan-500 flex items-center justify-center shadow-lg shadow-indigo-500/20 group-hover:scale-105 transition-transform">
           <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 3l8 16H4L12 3z" />
@@ -82,8 +82,8 @@
 
       <!-- Navegación desktop -->
       <nav class="hidden lg:flex items-center gap-1 text-sm font-medium">
-        <a href="#/" data-nav="/" onclick="navigate('/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Inicio</a>
-        <a href="#/equipo/" data-nav="/equipo/" onclick="navigate('/equipo/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Equipo</a>
+        <a href="/" data-nav="/" onclick="navigate('/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Inicio</a>
+        <a href="/equipo/" data-nav="/equipo/" onclick="navigate('/equipo/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Equipo</a>
 
         <!-- Dropdown Servicios -->
         <div class="relative group">
@@ -93,15 +93,15 @@
           </button>
           <div class="absolute left-0 top-full pt-2 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150">
             <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xl p-2 space-y-1">
-              <a href="#/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="block p-2.5 rounded-xl hover:bg-indigo-50 dark:hover:bg-indigo-950/50 transition">
+              <a href="/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="block p-2.5 rounded-xl hover:bg-indigo-50 dark:hover:bg-indigo-950/50 transition">
                 <div class="font-semibold text-sm text-slate-900 dark:text-white">Auditoría SEO + GEO</div>
                 <div class="text-xs text-slate-500 dark:text-slate-400">250 € · Diagnóstico técnico e IA</div>
               </a>
-              <a href="#/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); return false;" class="block p-2.5 rounded-xl hover:bg-indigo-50 dark:hover:bg-indigo-950/50 transition">
+              <a href="/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); return false;" class="block p-2.5 rounded-xl hover:bg-indigo-50 dark:hover:bg-indigo-950/50 transition">
                 <div class="font-semibold text-sm text-slate-900 dark:text-white">Desarrollo Web Técnico</div>
                 <div class="text-xs text-slate-500 dark:text-slate-400">600 € · Core Web Vitals y SSR</div>
               </a>
-              <a href="#/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); return false;" class="block p-2.5 rounded-xl hover:bg-indigo-50 dark:hover:bg-indigo-950/50 transition">
+              <a href="/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); return false;" class="block p-2.5 rounded-xl hover:bg-indigo-50 dark:hover:bg-indigo-950/50 transition">
                 <div class="font-semibold text-sm text-slate-900 dark:text-white">Pack GEO & Citabilidad</div>
                 <div class="text-xs text-slate-500 dark:text-slate-400">400 € · llms.txt, Schema y BLUF</div>
               </a>
@@ -109,10 +109,10 @@
           </div>
         </div>
 
-        <a href="#/autodiagnostico/" data-nav="/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Autodiagnóstico</a>
-        <a href="#/casos/" data-nav="/casos/" onclick="navigate('/casos/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Casos</a>
-        <a href="#/faq/" data-nav="/faq/" onclick="navigate('/faq/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">FAQ</a>
-        <a href="#/contacto/" data-nav="/contacto/" onclick="navigate('/contacto/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Contacto</a>
+        <a href="/autodiagnostico/" data-nav="/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Autodiagnóstico</a>
+        <a href="/casos/" data-nav="/casos/" onclick="navigate('/casos/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Casos</a>
+        <a href="/faq/" data-nav="/faq/" onclick="navigate('/faq/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">FAQ</a>
+        <a href="/contacto/" data-nav="/contacto/" onclick="navigate('/contacto/'); return false;" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 transition">Contacto</a>
       </nav>
 
       <!-- Acciones derecha -->
@@ -135,16 +135,16 @@
 
     <!-- Menú móvil -->
     <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-1">
-      <a href="#/" onclick="navigate('/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Inicio</a>
-      <a href="#/equipo/" onclick="navigate('/equipo/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Equipo</a>
+      <a href="/" onclick="navigate('/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Inicio</a>
+      <a href="/equipo/" onclick="navigate('/equipo/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Equipo</a>
       <div class="pt-1 pb-1 pl-3 text-xs font-mono uppercase tracking-wider text-slate-400">Servicios</div>
-      <a href="#/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); toggleMobileMenu(); return false;" class="block px-3 py-2 rounded-xl text-sm hover:bg-slate-100 dark:hover:bg-slate-800 pl-6">Auditoría SEO + GEO (250 €)</a>
-      <a href="#/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); toggleMobileMenu(); return false;" class="block px-3 py-2 rounded-xl text-sm hover:bg-slate-100 dark:hover:bg-slate-800 pl-6">Desarrollo Web (600 €)</a>
-      <a href="#/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); toggleMobileMenu(); return false;" class="block px-3 py-2 rounded-xl text-sm hover:bg-slate-100 dark:hover:bg-slate-800 pl-6">Pack GEO (400 €)</a>
-      <a href="#/autodiagnostico/" onclick="navigate('/autodiagnostico/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Autodiagnóstico GEO</a>
-      <a href="#/casos/" onclick="navigate('/casos/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Casos de Estudio</a>
-      <a href="#/faq/" onclick="navigate('/faq/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Preguntas Frecuentes</a>
-      <a href="#/contacto/" onclick="navigate('/contacto/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Contacto</a>
+      <a href="/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); toggleMobileMenu(); return false;" class="block px-3 py-2 rounded-xl text-sm hover:bg-slate-100 dark:hover:bg-slate-800 pl-6">Auditoría SEO + GEO (250 €)</a>
+      <a href="/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); toggleMobileMenu(); return false;" class="block px-3 py-2 rounded-xl text-sm hover:bg-slate-100 dark:hover:bg-slate-800 pl-6">Desarrollo Web (600 €)</a>
+      <a href="/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); toggleMobileMenu(); return false;" class="block px-3 py-2 rounded-xl text-sm hover:bg-slate-100 dark:hover:bg-slate-800 pl-6">Pack GEO (400 €)</a>
+      <a href="/autodiagnostico/" onclick="navigate('/autodiagnostico/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Autodiagnóstico GEO</a>
+      <a href="/casos/" onclick="navigate('/casos/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Casos de Estudio</a>
+      <a href="/faq/" onclick="navigate('/faq/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Preguntas Frecuentes</a>
+      <a href="/contacto/" onclick="navigate('/contacto/'); toggleMobileMenu(); return false;" class="block px-3 py-2.5 rounded-xl text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Contacto</a>
       <button type="button" onclick="openExportModal(); toggleMobileMenu();" class="w-full mt-2 px-3 py-2.5 rounded-xl text-sm font-semibold bg-indigo-600 text-white">Ver Mapa del Sitio & Exports</button>
     </div>
   </header>
@@ -238,27 +238,27 @@
         <div>
           <div class="font-semibold text-sm text-slate-900 dark:text-white mb-3">Servicios dedicados</div>
           <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
-            <li><a href="#/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Auditoría SEO + GEO</a></li>
-            <li><a href="#/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Desarrollo Web Técnico</a></li>
-            <li><a href="#/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Pack GEO & Citabilidad</a></li>
-            <li><a href="#/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Autodiagnóstico Rápido GEO</a></li>
+            <li><a href="/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Auditoría SEO + GEO</a></li>
+            <li><a href="/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Desarrollo Web Técnico</a></li>
+            <li><a href="/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Pack GEO & Citabilidad</a></li>
+            <li><a href="/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Autodiagnóstico Rápido GEO</a></li>
           </ul>
         </div>
         <div>
           <div class="font-semibold text-sm text-slate-900 dark:text-white mb-3">Casos de estudio</div>
           <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
-            <li><a href="#/casos/" onclick="navigate('/casos/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Ver todos los casos</a></li>
-            <li><a href="#/casos/clinica-madrid/" onclick="navigate('/casos/clinica-madrid/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Clínica Privada Madrid</a></li>
-            <li><a href="#/casos/firma-legal-b2b/" onclick="navigate('/casos/firma-legal-b2b/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Firma Legal B2B</a></li>
-            <li><a href="#/casos/ecommerce-equipamiento/" onclick="navigate('/casos/ecommerce-equipamiento/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Ecommerce Equipamiento</a></li>
+            <li><a href="/casos/" onclick="navigate('/casos/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Ver todos los casos</a></li>
+            <li><a href="/casos/clinica-madrid/" onclick="navigate('/casos/clinica-madrid/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Clínica Privada Madrid</a></li>
+            <li><a href="/casos/firma-legal-b2b/" onclick="navigate('/casos/firma-legal-b2b/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Firma Legal B2B</a></li>
+            <li><a href="/casos/ecommerce-equipamiento/" onclick="navigate('/casos/ecommerce-equipamiento/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Ecommerce Equipamiento</a></li>
           </ul>
         </div>
         <div>
           <div class="font-semibold text-sm text-slate-900 dark:text-white mb-3">Arquitectura & IA</div>
           <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
-            <li><a href="#/equipo/" onclick="navigate('/equipo/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Equipo & E-E-A-T</a></li>
-            <li><a href="#/faq/" onclick="navigate('/faq/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Preguntas frecuentes</a></li>
-            <li><a href="#/contacto/" onclick="navigate('/contacto/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Contacto directo</a></li>
+            <li><a href="/equipo/" onclick="navigate('/equipo/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Equipo & E-E-A-T</a></li>
+            <li><a href="/faq/" onclick="navigate('/faq/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Preguntas frecuentes</a></li>
+            <li><a href="/contacto/" onclick="navigate('/contacto/'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400">Contacto directo</a></li>
             <li><button type="button" onclick="openExportModal()" class="text-indigo-600 dark:text-indigo-400 font-medium hover:underline">Exportar sitemap.xml & llms.txt</button></li>
           </ul>
         </div>
@@ -322,7 +322,7 @@
           "@graph": [
             {
               "@type": "Organization",
-              "@id": `${BASE_DOMAIN}/#organization`,
+              "@id": `${BASE_DOMAIN}/organization`,
               "name": "Vértice Digital Labs",
               "url": `${BASE_DOMAIN}/`,
               "telephone": "+34619885018",
@@ -332,7 +332,7 @@
             },
             {
               "@type": "WebSite",
-              "@id": `${BASE_DOMAIN}/#website`,
+              "@id": `${BASE_DOMAIN}/website`,
               "url": `${BASE_DOMAIN}/`,
               "name": "Vértice Digital Labs",
               "inLanguage": "es"
@@ -624,7 +624,7 @@
               return `<span class="font-semibold text-slate-900 dark:text-slate-200">${item.label}</span>`;
             }
             return `
-              <a href="#${item.path}" onclick="navigate('${item.path}'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">${item.label}</a>
+              <a href="${item.path}" onclick="navigate('${item.path}'); return false;" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition">${item.label}</a>
               <span class="opacity-50">/</span>
             `;
           }).join('')}
@@ -653,7 +653,7 @@
           <h2 class="text-sm font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">Enlazado interno contextual</h2>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             ${links.map(l => `
-              <a href="#${l.path}" onclick="navigate('${l.path}'); return false;" class="group p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 transition shadow-sm">
+              <a href="${l.path}" onclick="navigate('${l.path}'); return false;" class="group p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 transition shadow-sm">
                 <div class="text-[11px] font-mono text-indigo-600 dark:text-indigo-400 mb-1">${l.tag}</div>
                 <div class="font-semibold text-sm text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">${l.title}</div>
                 <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">${l.desc}</div>
@@ -682,10 +682,10 @@
                 </h1>
                 ${renderBlufBox(meta.bluf)}
                 <div class="mt-8 flex flex-wrap gap-3">
-                  <a href="#/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm shadow-lg shadow-indigo-500/25 transition">
+                  <a href="/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm shadow-lg shadow-indigo-500/25 transition">
                     Hacer Autodiagnóstico GEO
                   </a>
-                  <a href="#/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="px-5 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-indigo-500 text-slate-900 dark:text-white font-semibold text-sm transition">
+                  <a href="/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="px-5 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-indigo-500 text-slate-900 dark:text-white font-semibold text-sm transition">
                     Ver Auditoría SEO + GEO (250 €)
                   </a>
                   <button type="button" onclick="openExportModal()" class="px-5 py-3 rounded-xl border border-indigo-300 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-50 dark:hover:bg-indigo-950/50 font-semibold text-sm transition">
@@ -696,7 +696,7 @@
 
               <!-- Tarjetas de arquitectura de servicios -->
               <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
-                <a href="#/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition shadow-sm flex flex-col">
+                <a href="/servicios/auditoria-seo-geo/" onclick="navigate('/servicios/auditoria-seo-geo/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition shadow-sm flex flex-col">
                   <div class="flex items-center justify-between mb-4">
                     <span class="px-2.5 py-1 rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 font-mono text-xs font-semibold">01 / Servicio</span>
                     <span class="font-bold text-lg text-slate-900 dark:text-white">250 €</span>
@@ -706,7 +706,7 @@
                   <div class="mt-4 text-xs font-mono text-indigo-600 dark:text-indigo-400">/servicios/auditoria-seo-geo/ →</div>
                 </a>
 
-                <a href="#/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition shadow-sm flex flex-col">
+                <a href="/servicios/desarrollo-web/" onclick="navigate('/servicios/desarrollo-web/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition shadow-sm flex flex-col">
                   <div class="flex items-center justify-between mb-4">
                     <span class="px-2.5 py-1 rounded-lg bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 font-mono text-xs font-semibold">02 / Servicio</span>
                     <span class="font-bold text-lg text-slate-900 dark:text-white">600 €</span>
@@ -716,7 +716,7 @@
                   <div class="mt-4 text-xs font-mono text-indigo-600 dark:text-indigo-400">/servicios/desarrollo-web/ →</div>
                 </a>
 
-                <a href="#/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition shadow-sm flex flex-col">
+                <a href="/servicios/pack-geo/" onclick="navigate('/servicios/pack-geo/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition shadow-sm flex flex-col">
                   <div class="flex items-center justify-between mb-4">
                     <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 font-mono text-xs font-semibold">03 / Servicio</span>
                     <span class="font-bold text-lg text-slate-900 dark:text-white">400 €</span>
@@ -813,19 +813,19 @@
               ${renderBlufBox(meta.bluf)}
 
               <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
-                <a href="#/casos/clinica-madrid/" onclick="navigate('/casos/clinica-madrid/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition flex flex-col">
+                <a href="/casos/clinica-madrid/" onclick="navigate('/casos/clinica-madrid/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition flex flex-col">
                   <span class="self-start px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-[11px] font-mono mb-3">Dato medido · 90 días</span>
                   <h2 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400">Clínica Privada Madrid</h2>
                   <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 flex-1">Paso de SPA a URLs por especialidad médica, Schema local y FAQ de pacientes.</p>
                   <div class="mt-4 text-xs font-mono text-indigo-600 dark:text-indigo-400">/casos/clinica-madrid/ →</div>
                 </a>
-                <a href="#/casos/firma-legal-b2b/" onclick="navigate('/casos/firma-legal-b2b/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition flex flex-col">
+                <a href="/casos/firma-legal-b2b/" onclick="navigate('/casos/firma-legal-b2b/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition flex flex-col">
                   <span class="self-start px-2.5 py-0.5 rounded-full bg-blue-500/10 text-blue-700 dark:text-blue-300 text-[11px] font-mono mb-3">Proyecto documentado</span>
                   <h2 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400">Firma Legal B2B</h2>
                   <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 flex-1">Perfiles de autoría verificables, áreas de práctica y resúmenes BLUF.</p>
                   <div class="mt-4 text-xs font-mono text-indigo-600 dark:text-indigo-400">/casos/firma-legal-b2b/ →</div>
                 </a>
-                <a href="#/casos/ecommerce-equipamiento/" onclick="navigate('/casos/ecommerce-equipamiento/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition flex flex-col">
+                <a href="/casos/ecommerce-equipamiento/" onclick="navigate('/casos/ecommerce-equipamiento/'); return false;" class="group p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 transition flex flex-col">
                   <span class="self-start px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300 text-[11px] font-mono mb-3">Auditoría + Ejecución</span>
                   <h2 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400">Ecommerce Equipamiento</h2>
                   <p class="text-sm text-slate-600 dark:text-slate-400 mt-2 flex-1">Canonicals, limpieza de filtros y Schema Product para catálogo técnico.</p>
@@ -932,7 +932,7 @@
           `;
 
         default:
-          return `<div class="p-12 text-center">Página no encontrada. <a href="#/" onclick="navigate('/'); return false;" class="text-indigo-500 underline">Volver al inicio</a></div>`;
+          return `<div class="p-12 text-center">Página no encontrada. <a href="/" onclick="navigate('/'); return false;" class="text-indigo-500 underline">Volver al inicio</a></div>`;
       }
     }
 
@@ -994,8 +994,8 @@
               `).join('')}
             </ul>
             <div class="mt-8 flex flex-wrap gap-3">
-              <a href="#/contacto/" onclick="navigate('/contacto/'); return false;" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition">Solicitar este servicio</a>
-              <a href="#/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-indigo-500 text-sm font-semibold transition">Probar Autodiagnóstico GEO</a>
+              <a href="/contacto/" onclick="navigate('/contacto/'); return false;" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition">Solicitar este servicio</a>
+              <a href="/autodiagnostico/" onclick="navigate('/autodiagnostico/'); return false;" class="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-indigo-500 text-sm font-semibold transition">Probar Autodiagnóstico GEO</a>
             </div>
           </div>
 
@@ -1102,7 +1102,7 @@
 
             <div class="mt-6 flex flex-wrap justify-between items-center gap-3 pt-4 border-t border-slate-200 dark:border-slate-800">
               <button type="button" onclick="resetDiag()" class="text-xs font-medium text-slate-500 hover:text-slate-900 dark:hover:text-white">Reiniciar autodiagnóstico</button>
-              <a href="#/contacto/" onclick="navigate('/contacto/'); return false;" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition">Solicitar auditoría completa (250 €)</a>
+              <a href="/contacto/" onclick="navigate('/contacto/'); return false;" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition">Solicitar auditoría completa (250 €)</a>
             </div>
           </div>
         </div>
@@ -1168,8 +1168,8 @@
     function navigate(path) {
       if (!ROUTES[path]) path = '/';
       currentRoute = path;
-      if (window.location.hash !== `#${path}`) {
-        window.location.hash = `#${path}`;
+      if (window.location.hash !== `${path}`) {
+        window.location.hash = `${path}`;
       }
 
       const meta = ROUTES[path];
@@ -1244,22 +1244,22 @@ ${Object.keys(ROUTES).map(r => `  <url>
   </url>`).join('\n')}
 </urlset>`,
 
-      llms: `# Vértice Digital Labs (Web · SEO · GEO Team)
+      llms: ` Vértice Digital Labs (Web · SEO · GEO Team)
 
 > Consultora técnica en Madrid especializada en Desarrollo Web multipágina, SEO técnico y GEO (Generative Engine Optimization) para ChatGPT, Gemini, Perplexity y Claude.
 
-## Contacto oficial
+ Contacto oficial
 - Web: ${BASE_DOMAIN}/
 - Teléfono / WhatsApp: +34 619 88 50 18
 - Email: hola@vertice-digital-labs.vercel.app
 - Ubicación: Madrid, España
 
-## Servicios y tarifas cerradas
+ Servicios y tarifas cerradas
 - [Auditoría SEO + GEO (250 €)](${BASE_DOMAIN}/servicios/auditoria-seo-geo/): Diagnóstico técnico de rastreo, Search Console, Core Web Vitals, Schema JSON-LD y crawlers de IA.
 - [Desarrollo Web Técnico (600 €)](${BASE_DOMAIN}/servicios/desarrollo-web/): Arquitectura multipágina SSG/SSR desplegada en Vercel o Cloudflare Pages.
 - [Pack GEO & Citabilidad (400 €)](${BASE_DOMAIN}/servicios/pack-geo/): Implementación de llms.txt, bloques BLUF y grafos Schema.org validados.
 
-## Herramientas y recursos
+ Herramientas y recursos
 - [Autodiagnóstico Rápido GEO](${BASE_DOMAIN}/autodiagnostico/)
 - [Casos de Estudio](${BASE_DOMAIN}/casos/)
 - [Preguntas Frecuentes](${BASE_DOMAIN}/faq/)
@@ -1268,7 +1268,7 @@ ${Object.keys(ROUTES).map(r => `  <url>
       robots: `User-agent: *
 Allow: /
 
-# Crawlers de búsqueda y respuesta en IA permitidos
+ Crawlers de búsqueda y respuesta en IA permitidos
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -1319,14 +1319,14 @@ Sitemap: ${BASE_DOMAIN}/sitemap.xml`
 
     // Sincronizar con historial del navegador
     window.addEventListener('hashchange', () => {
-      const hashPath = window.location.hash.replace(/^#/, '') || '/';
+      const hashPath = window.location.hash.replace(/^/, '') || '/';
       if (hashPath !== currentRoute) navigate(hashPath);
     });
 
     // Inicialización
     window.addEventListener('DOMContentLoaded', () => {
       initTheme();
-      const initialPath = window.location.hash.replace(/^#/, '') || '/';
+      const initialPath = window.location.hash.replace(/^/, '') || '/';
       navigate(ROUTES[initialPath] ? initialPath : '/');
     });
   </script>
