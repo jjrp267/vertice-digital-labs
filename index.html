@@ -7,7 +7,7 @@
   <meta name="google-site-verification" content="pGXdVXpLNAVqBLwuRFgy-h_2qQK4DfMLxWU-klrzkZk" />
 
   <meta name="description" content="Consultora técnica especializada en Desarrollo Web de alto rendimiento, SEO técnico y GEO (Generative Engine Optimization) para ChatGPT, Gemini y Perplexity." />
-  <link rel="canonical" href="https://vertice-digital-labs.vercel.app/" />
+  <link rel="canonical" href="https://vertice-digital-labs.jjrp267.workers.dev/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -23,12 +23,12 @@
           },
           colors: {
             brand: {
-              50: 'eef2ff',
-              100: 'e0e7ff',
-              400: '818cf8',
-              500: '6366f1',
-              600: '4f46e5',
-              700: '4338ca'
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              400: '#818cf8',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca'
             }
           }
         }
@@ -158,7 +158,7 @@
           200 OK
         </span>
         <span class="font-mono text-slate-600 dark:text-slate-300 truncate">
-          https://vertice-digital-labs.vercel.app<span id="url-bar-path" class="font-semibold text-indigo-600 dark:text-indigo-400">/</span>
+          https://vertice-digital-labs.jjrp267.workers.dev<span id="url-bar-path" class="font-semibold text-indigo-600 dark:text-indigo-400">/</span>
         </span>
       </div>
       <div class="flex items-center gap-2">
@@ -306,7 +306,7 @@
     // =========================================================================
     // DATOS ESTRUCTURADOS DE RUTAS (ARQUITECTURA MULTIPÁGINA SEO + GEO)
     // =========================================================================
-    const BASE_DOMAIN = 'https://vertice-digital-labs.vercel.app';
+    const BASE_DOMAIN = 'https://vertice-digital-labs.jjrp267.workers.dev';
 
     const ROUTES = {
       '/': {
@@ -1163,13 +1163,22 @@
     }
 
     // =========================================================================
-    // ROUTER MULTIPÁGINA (HASH LIMPIO + ACTUALIZACIÓN SEO/GEO)
+    // ROUTER MULTIPÁGINA (URLs LIMPIAS + ACTUALIZACIÓN SEO/GEO)
     // =========================================================================
-    function navigate(path) {
+    // Convierte la URL actual en una ruta conocida (añade la barra final si falta)
+    function getPathFromUrl() {
+      let path = window.location.pathname.replace(/index\.html$/, '');
+      if (!path.endsWith('/')) path += '/';
+      return ROUTES[path] ? path : '/';
+    }
+
+    function navigate(path, { replace = false } = {}) {
       if (!ROUTES[path]) path = '/';
       currentRoute = path;
-      if (window.location.hash !== `${path}`) {
-        window.location.hash = `${path}`;
+      if (replace) {
+        history.replaceState(null, '', path);
+      } else if (window.location.pathname !== path) {
+        history.pushState(null, '', path);
       }
 
       const meta = ROUTES[path];
@@ -1244,22 +1253,22 @@ ${Object.keys(ROUTES).map(r => `  <url>
   </url>`).join('\n')}
 </urlset>`,
 
-      llms: ` Vértice Digital Labs (Web · SEO · GEO Team)
+      llms: `# Vértice Digital Labs (Web · SEO · GEO Team)
 
 > Consultora técnica en Madrid especializada en Desarrollo Web multipágina, SEO técnico y GEO (Generative Engine Optimization) para ChatGPT, Gemini, Perplexity y Claude.
 
- Contacto oficial
+## Contacto oficial
 - Web: ${BASE_DOMAIN}/
 - Teléfono / WhatsApp: +34 619 88 50 18
 - Email: hola@vertice-digital-labs.vercel.app
 - Ubicación: Madrid, España
 
- Servicios y tarifas cerradas
+## Servicios y tarifas cerradas
 - [Auditoría SEO + GEO (250 €)](${BASE_DOMAIN}/servicios/auditoria-seo-geo/): Diagnóstico técnico de rastreo, Search Console, Core Web Vitals, Schema JSON-LD y crawlers de IA.
 - [Desarrollo Web Técnico (600 €)](${BASE_DOMAIN}/servicios/desarrollo-web/): Arquitectura multipágina SSG/SSR desplegada en Vercel o Cloudflare Pages.
 - [Pack GEO & Citabilidad (400 €)](${BASE_DOMAIN}/servicios/pack-geo/): Implementación de llms.txt, bloques BLUF y grafos Schema.org validados.
 
- Herramientas y recursos
+## Herramientas y recursos
 - [Autodiagnóstico Rápido GEO](${BASE_DOMAIN}/autodiagnostico/)
 - [Casos de Estudio](${BASE_DOMAIN}/casos/)
 - [Preguntas Frecuentes](${BASE_DOMAIN}/faq/)
@@ -1268,7 +1277,7 @@ ${Object.keys(ROUTES).map(r => `  <url>
       robots: `User-agent: *
 Allow: /
 
- Crawlers de búsqueda y respuesta en IA permitidos
+# Crawlers de búsqueda y respuesta en IA permitidos
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -1317,17 +1326,18 @@ Sitemap: ${BASE_DOMAIN}/sitemap.xml`
       if (e.key === 'Escape') closeExportModal();
     });
 
-    // Sincronizar con historial del navegador
-    window.addEventListener('hashchange', () => {
-      const hashPath = window.location.hash.replace(/^/, '') || '/';
-      if (hashPath !== currentRoute) navigate(hashPath);
+    // Sincronizar con los botones atrás/adelante del navegador
+    window.addEventListener('popstate', () => {
+      navigate(getPathFromUrl(), { replace: true });
     });
 
     // Inicialización
     window.addEventListener('DOMContentLoaded', () => {
       initTheme();
-      const initialPath = window.location.hash.replace(/^/, '') || '/';
-      navigate(ROUTES[initialPath] ? initialPath : '/');
+      // Los enlaces antiguos con almohadilla (/#/equipo/) pasan a la URL limpia
+      const oldHash = window.location.hash.slice(1);
+      const initialPath = ROUTES[oldHash] ? oldHash : getPathFromUrl();
+      navigate(initialPath, { replace: true });
     });
   </script>
 </body>

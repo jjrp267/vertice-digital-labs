@@ -2,7 +2,7 @@
 
 Estudio de **ingeniería web, SEO técnico y GEO (*Generative Engine Optimization*)** orientado a crear sitios rápidos, accesibles y fácilmente citables por buscadores y asistentes de IA.
 
-🌐 **Web oficial:** [Vértice Digital Labs — Ingeniería Web, SEO y GEO](https://vertice-digital-labs.vercel.app/)
+🌐 **Web oficial:** [Vértice Digital Labs — Ingeniería Web, SEO y GEO](https://vertice-digital-labs.jjrp267.workers.dev/)
 
 ---
 
@@ -22,7 +22,7 @@ Estudio de **ingeniería web, SEO técnico y GEO (*Generative Engine Optimizatio
 
 ## Enlaces
 
-- **Sitio web:** [https://vertice-digital-labs.vercel.app/](https://vertice-digital-labs.vercel.app/)
+- **Sitio web:** [https://vertice-digital-labs.jjrp267.workers.dev/](https://vertice-digital-labs.jjrp267.workers.dev/)
 
 ---
 
